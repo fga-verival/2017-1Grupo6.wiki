@@ -138,15 +138,16 @@ Esta atividade também incluir uma subatividade onde a Revisão da Arquitetura �
 A meta da fase de construção é esclarecer os requisitos restantes e concluir o desenvolvimento do sistema com base na arquitetura da baseline.    
     
 <h4> 6.1 Preparar o Ambiente Para Uma Iteração </h4> 
-<h5>6.1.1 - Papéis:</h5>
-<h5>6.1.2 - Artefatos de Entrada:</h5>
-<h5>6.1.3 - Artefatos de Saída:</h5>
+<h5>6.1.1 - Papéis: Engenheiro de Processos, Especialista em Ferramentas e Redator Técnico</h5>
+<h5>6.1.2 - Artefatos de Entrada: Plano de Desenvolvimento de Software</h5>
+<h5>6.1.3 - Artefatos de Saída: Caso de Desenvolvimento, Templates Específicos do Projeto, Diretrizes Específicas do Projeto, Ferramentas</h5>
 <h5>6.1.4 - Atividades de Verival:</h5>
-<h5>6.1.5 - Descrição da Atividade:</h5>
+<h5>6.1.5 - Descrição da Atividade: Com base na avaliação do processo e das ferramentas da iteração anterior,
+ o Engenheiro do Processo refina mais o caso, o template e as diretrizes do desenvolvimento. O especialista em ferramentas faz as mudanças necessárias nas ferramentas</h5>
 
 <h4>  6.2 Desenvolver Componentes  </h4> 
-<h5> 6.2.1 - Papéis:</h5>
-<h5> 6.2.2 - Artefatos de Entrada:</h5>
+<h5> 6.2.1 - Papéis:  </h5>
+<h5> 6.2.2 - Artefatos de Entrada: </h5>
 <h5> 6.2.3 - Artefatos de Saída:</h5>
 <h5> 6.2.4 - Atividades de Verival:</h5>
 <h5> 6.2.5 - Descrição da Atividade:</h5>
