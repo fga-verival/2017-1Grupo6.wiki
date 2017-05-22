@@ -1,6 +1,6 @@
 ![Logo UNB FGA](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/logoUnb.jpg)    
     
-<center>
+<p align="center">
 **Universidade de Brasília - FGA**
 **Disciplina: Verificação e Validação de Software**  
 **Professor: Ricardo Ajax**  
@@ -11,4 +11,4 @@
                     **Matheus Figueiredo - 14/0047743**
                     **Matheus Mello - 11/0017692**    
                      **Victor Hugo Lopes - 13/0136581**     
-</center>
+</p>
