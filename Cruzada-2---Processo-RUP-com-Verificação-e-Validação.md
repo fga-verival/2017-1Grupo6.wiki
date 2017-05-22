@@ -1,8 +1,8 @@
 ![Logo UNB FGA](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/logoUnb.jpg)    
     
 <p align="center">
-**Universidade de Brasília - FGA**
-**Disciplina: Verificação e Validação de Software**  
+**Universidade de Brasília - FGA** <br>
+**Disciplina: Verificação e Validação de Software**  <br>
 **Professor: Ricardo Ajax**  
 **Grupo 6**  
 **Integrantes/Matrícula:   Dandara Aranha - 110010256**   
