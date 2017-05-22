@@ -47,7 +47,9 @@ disponibilizados para as partes interessadas.     <br>
 </p> 
     
    
-<h3> 3. Processo Geral </h3>
+<h3> 3. Processo Geral </h3>    
+    ![Processo geral rup e verival](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/GeralVeriVal.png)
+
 <h3> 4. Processo de Iniciação </h3>    
 <p>    
 A meta dominante da fase de iniciação é atingir o consenso entre todos os envolvidos sobre os objetivos do ciclo de vida do projeto. A fase de iniciação tem muita importância principalmente para os esforços dos desenvolvimentos novos, nos quais há muitos riscos de negócios e de requisitos que devem ser tratados para que o projeto possa prosseguir.    
