@@ -77,16 +77,16 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
 <h5>4.3.4 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
     
 <h4>4.4 Desenvolver Visão Inicial </h4>
-<h5>4.4.1 - Papéis :</h5>
-<h5>4.4.2 - Artefatos de Entrada :</h5>
-<h5>4.4.3 - Artefatos de Saída :</h5>
-<h5>4.4.4 - Descrição da Atividade:</h5>
+<h5>4.4.1 - Papéis :</h5> Coordenador de Projeto
+<h5>4.4.2 - Artefatos de Entrada :</h5> Analisar Problema, Definir Escopo Inicial
+<h5>4.4.3 - Artefatos de Saída :</h5> Requisitos Iniciais
+<h5>4.4.4 - Descrição da Atividade:</h5> Abrange atividades requeridas para desenvolver a visão inicial para o projeto.
 
 <h4>4.5 Planejar Próxima Iteração </h4>
-<h5>4.5.1 - Papéis :</h5>
-<h5>4.5.2 - Artefatos de Entrada :</h5>
-<h5>4.5.3 - Artefatos de Saída :</h5>
-<h5>4.5.4 - Descrição da Atividade: </h5>
+<h5>4.5.1 - Papéis :</h5> 
+<h5>4.5.2 - Artefatos de Entrada :</h5> 
+<h5>4.5.3 - Artefatos de Saída :</h5> 
+<h5>4.5.4 - Descrição da Atividade: </h5> 
 
 <h3> 5. Processo de Elaboração </h3>     
 O objetivo da fase de elaboração é definir a arquitetura do sistema para fornecer uma base estável para a maior parte do projeto e diminuir o esforço de implementação na fase de construção.   
