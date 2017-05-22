@@ -1,6 +1,6 @@
 ![Logo UNB FGA](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/logoUnb.jpg)    
     
-** Universidade de Brasília - FGA  **
+**Universidade de Brasília - FGA**
 
 Disciplina: Verificação e Validação de Software  
 
