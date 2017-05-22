@@ -71,9 +71,9 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
 <h5>4.2.4 - Descrição da Atividade:</h5> Abrange o planejamento geral para o release. Não inclui o planejamento detalhado para teste do produto     
     
 <h4>4.3 Monitorar e Controlar Projeto</h4>
-<h5>4.3.1 - Papéis :</h5>
-<h5>4.3.2 - Artefatos de Entrada :</h5>
-<h5>4.3.3 - Artefatos de Saída :</h5>
+<h5>4.3.1 - Papéis :</h5> Coordenador de Projeto
+<h5>4.3.2 - Artefatos de Entrada :</h5> Monitorar Status
+<h5>4.3.3 - Artefatos de Saída :</h5> Resolver Exceções e problemas, Revisão de Projeto
 <h5>4.3.4 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
     
 <h4>4.4 Desenvolver Visão Inicial </h4>
