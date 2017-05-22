@@ -138,33 +138,33 @@ Esta atividade também incluir uma subatividade onde a Revisão da Arquitetura �
 A meta da fase de construção é esclarecer os requisitos restantes e concluir o desenvolvimento do sistema com base na arquitetura da baseline.    
     
 <h4> 6.1 Preparar o Ambiente Para Uma Iteração </h4> 
-<h5>6.1.1 - Papéis: </h5>Engenheiro de Processos, Especialista em Ferramentas e Redator Técnico
+<h5>6.1.1 - Papéis: </h5>Engenheiro de Processos, Especialista em Ferramentas
 <h5>6.1.2 - Artefatos de Entrada: </h5>Plano de Desenvolvimento de Software
 <h5>6.1.3 - Artefatos de Saída: </h5>Caso de Desenvolvimento, Templates Específicos do Projeto, Diretrizes Específicas do Projeto, Ferramentas
 <h5>6.1.4 - Atividades de Verival: </h5>
-<h5>6.1.5 - Descrição da Atividade: </h5>Com base na avaliação do processo e das ferramentas da iteração anterior,
- o Engenheiro do Processo refina mais o caso, o template e as diretrizes do desenvolvimento. O especialista em ferramentas faz as mudanças necessárias nas ferramentas
+<h5>6.1.5 - Descrição da Atividade: </h5>Com base na avaliação do processo e das ferramentas da iteração anterior, o Engenheiro do Processo refina mais o caso, o template e as diretrizes do desenvolvimento. O especialista em ferramentas faz as mudanças necessárias nas ferramentas
 
 <h4>  6.2 Desenvolver Componentes  </h4> 
-<h5> 6.2.1 - Papéis:  </h5>
-<h5> 6.2.2 - Artefatos de Entrada: </h5>
-<h5> 6.2.3 - Artefatos de Saída:</h5>
+<h5> 6.2.1 - Papéis: Implementador </h5>
+<h5> 6.2.2 - Artefatos de Entrada: Classe de Design</h5>
+<h5> 6.2.3 - Artefatos de Saída: Componente</h5>
 <h5> 6.2.4 - Atividades de Verival:</h5>
-<h5> 6.2.5 - Descrição da Atividade:</h5>
+<h5> 6.2.5 - Descrição da Atividade: Os implementadores desenvolvem o código, de acordo com as diretrizes de programação do projeto, para implementar o Componente no modelo de implementação.</h5>
 
 <h4>  6.3 Integrar e Testar  </h4> 
-<h5> 6.3.1 - Papéis: </h5>
-<h5> 6.3.2 - Artefatos de Entrada: </h5>
-<h5> 6.3.3 - Artefatos de Saída: </h5>
+<h5> 6.3.1 - Papéis: Designer de Teste, Analista de Teste, Testador, Gerenciador de Teste, Implementador, Integrador, Engenheiro do Processo</h5>
+<h5> 6.3.2 - Artefatos de Entrada: Subsistemas de Implementação, Plano de Integração da Build, Plano de Teste</h5>
+<h5> 6.3.3 - Artefatos de Saída: Build, Arquitetura Para Automatização dos Testes, Caso de Teste
+</h5>
 <h5> 6.3.4 - Atividades de Verival: </h5>
-<h5> 6.3.5 - Descrição da Atividade: </h5>
+<h5> 6.3.5 - Descrição da Atividade: A finalidade da integração do sistema é combinar a funcionalidade do modelo de implementação atualmente disponível em um build. O integrador do sistema adiciona subsistemas em incrementos e cria um build que é entregue aos testadores para fazer o teste de integração geral. O gerenciador de teste irá criar o plano de teste, o testador irá pegar a funcionalidade que o implementador criou e irá testar, baseado no plano de teste. O analista irá verificar se o que o implementador e o testador fizeram está correto e irá validar isso juntamente com o plano de teste. O engenheiro do processo, aquele que foi um dos responsáveis por todo o processo, do início ao fim, irá verificar se tudo está certo. Com todos estes passos sendo seguidos corretamente, serão gerados os casos de testes e qual será a arquitetura para automatização dos testes.</h5>
 
 <h4>  6.4 Planejar Próxima Iteração  </h4> 
-<h5> 6.4.1 - Papéis: </h5>
-<h5> 6.4.2 - Artefatos de Entrada: </h5>
-<h5> 6.4.3 - Artefatos de Saída: </h5>
+<h5> 6.4.1 - Papéis: Coordenador de Projeto, Revisor de Gerenciamento</h5>
+<h5> 6.4.2 - Artefatos de Entrada: Plano de Iteração, Plano de Desenvolvimento de Software</h5>
+<h5> 6.4.3 - Artefatos de Saída: Plano de Iteração</h5>
 <h5> 6.4.4 - Atividades de Verival: </h5>
-<h5> 6.4.5 - Descrição da Atividade: </h5>
+<h5> 6.4.5 - Descrição da Atividade: O gerente do projeto compara o custo real, a programação e o conteúdo da iteração com o plano de iteração, determina se haverá necessidade de retrabalho, e caso positivo atribui-o a iterações futuras, atualiza a lista de riscos, o plano do projeto e prepara o plano da próxima iteração. Convém considerar aqui os números sobre a produtividade, o tamanho do código e o tamanho do banco de dados. O gerente do projeto, em cooperação com o engenheiro do processo e o especialista na ferramenta, avalia o processo e a utilização de ferramentas. As lições aprendidas serão usadas na preparação do ambiente para a próxima iteração.</h5>
 
 <h3> 7. Processo de Transição </h3>    
 
