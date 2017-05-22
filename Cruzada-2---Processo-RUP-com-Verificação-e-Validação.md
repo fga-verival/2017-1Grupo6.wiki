@@ -1,14 +1,10 @@
 ![Logo UNB FGA](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/logoUnb.jpg)    
     
 **Universidade de Brasília - FGA**
-
-Disciplina: Verificação e Validação de Software  
-
-Professor: Ricardo Ajax  
-
-Grupo 6  
-
-Integrantes/Matrícula:   Dandara Aranha - 110010256
+**Disciplina: Verificação e Validação de Software**  
+**Professor: Ricardo Ajax**  
+**Grupo 6**  
+**Integrantes/Matrícula:   Dandara Aranha - 110010256**
                     Isaac Borges - 11/0121996
                     Leonardo Arthur - 14/0025171
                     Matheus Figueiredo - 14/0047743
