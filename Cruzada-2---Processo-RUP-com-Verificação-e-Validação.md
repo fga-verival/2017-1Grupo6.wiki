@@ -53,11 +53,41 @@ disponibilizados para as partes interessadas.     <br>
 A meta dominante da fase de iniciação é atingir o consenso entre todos os envolvidos sobre os objetivos do ciclo de vida do projeto. A fase de iniciação tem muita importância principalmente para os esforços dos desenvolvimentos novos, nos quais há muitos riscos de negócios e de requisitos que devem ser tratados para que o projeto possa prosseguir.    
  </p>    
 
-<h4> 4.1 Preparar Ambientes do Projeto </h4>
-<h5> 4.1.1 - Papéis : </h5> Engenheiro de Processos
-<h5> 4.1.2 - Artefatos de Entrada :  </h5>Processo de Desenvolvimento
-4.1.3 - Artefatos de Saída : Selecionar e adquirir ferramentas, Preparar diretrizes para o projeto
-4.1.4 - Descrição da Atividade: Essa tarefa é onde o processo de desenvolvimento é personalizado para atingir as necessidades específicas do projeto.
+<h4> 4.1 Preparar Ambientes do Projeto</h4>
+<h5> 4.1.1 - Papéis :</h5> Engenheiro de Processos
+<h5> 4.1.2 - Artefatos de Entrada :</h5> Processo de Desenvolvimento
+<h5>4.1.3 - Artefatos de Saída :</h5> Selecionar e adquirir ferramentas, Preparar diretrizes para o projeto
+<h5>4.1.4 - Descrição da Atividade:</h5>  Essa tarefa é onde o processo de desenvolvimento é personalizado para atingir as necessidades específicas do projeto.        
+      
+<h4>4.2 Definir Planos do Projeto</h4>
+<h5>4.2.1 - Papéis : </h5>Coordenador de Projeto
+<h5>4.2.2 - Artefatos de Entrada :</h5> Organização de Projeto
+<h5>4.2.3 - Artefatos de Saída :</h5> Plano de Riscos, Plano de Métricas, Plano de Qualidade, Planejar Fases e iterações
+<h5>4.2.4 - Descrição da Atividade:</h5> Abrange o planejamento geral para o release. Não inclui o planejamento detalhado para teste do produto     
+    
+<h4>4.3 Monitorar e Controlar Projeto</h4>
+<h5>4.3.1 - Papéis :</h5>
+<h5>4.3.2 - Artefatos de Entrada :</h5>
+<h5>4.3.3 - Artefatos de Saída :</h5>
+<h5>4.3.4 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
+    
+<h4>4.4 Desenvolver Visão Inicial </h4>
+<h5>4.4.1 - Papéis :</h5>
+<h5>4.4.2 - Artefatos de Entrada :</h5>
+<h5>4.4.3 - Artefatos de Saída :</h5>
+<h5>4.4.4 - Descrição da Atividade:</h5>
+
+<h4>4.5 Planejar Próxima Iteração </h4>
+<h5>4.5.1 - Papéis :</h5>
+<h5>4.5.2 - Artefatos de Entrada :</h5>
+<h5>4.5.3 - Artefatos de Saída :</h5>
+<h5>4.5.4 - Descrição da Atividade: </h5>
+
+<h3> 5. Processo de Elaboração </h3>     
+O objetivo da fase de elaboração é definir a arquitetura do sistema para fornecer uma base estável para a maior parte do projeto e diminuir o esforço de implementação na fase de construção.
+
+
+
 
 
     
