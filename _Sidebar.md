@@ -1,1 +1,1 @@
-[Cruzada 2](https://github.com/fga-verival/2017-1Grupo6/wiki/Cruzada-2)
+[Cruzada 2](fga-verival/2017-1Grupo6/wiki/Cruzada-2)
