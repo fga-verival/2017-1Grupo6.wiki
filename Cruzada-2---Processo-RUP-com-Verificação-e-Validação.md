@@ -12,7 +12,10 @@
                     <b>Matheus Mello - 11/0017692</b> <br>   
                      <b>Victor Hugo Lopes - 13/0136581</b> <br>     
 </p>    
-<h3> 1. Introdução     
+<h3> 1. Introdução         <br>    
+    
+
+
 <h3> 2. Acrônimos       
        <h4> 2.1 Acrônimos Para Validação    </h4>    
 <p>
@@ -238,6 +241,10 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 <h5> 7.9.3 - Artefatos de Saída :</h5> Registro da Revisão
 <h5> 7.9.4 - Atividades de Verival : </h5> VAL6 , VAL7, VER6
 <h5> 7.9.5 - Descrição da Atividade : </h5> Este é o último passo deste processo, pois é nele que o coordenador do projeto e o gerente de revisão irão pegar o plano de desenvolvimento de software e irão revisar tudo o que foi utilizado como insumo humano e tecnológico, o que deu certo e o que não deu certo a fim de não cometer os mesmos erros no próximo projeto e o que deu certo ser aprimorado. Como saída desta atividade é feito o registro da revisão.
+
+<h3> 8. Conclusão </h3>
+
+A partir dos resultados obtidos no estudo do processo do RUP, das atividades gerais de um processo de verificação e validação de software e das atividades de verificação de validação no MPS-Br, pode-se confirmar que é possível aplicar as atividades do MPS-Br nível D de verificação e validação em um processo do RUP. O que implica no aumento da maturidade de um processo e pode consequentemente resultar em aumento da qualidade do processo.
 
   
 
