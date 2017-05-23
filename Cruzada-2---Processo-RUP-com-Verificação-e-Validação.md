@@ -143,6 +143,8 @@ Esta atividade também incluir uma subatividade onde a Revisão da Arquitetura �
 
 <h3> 6. Processo de Construção </h3>    
 A meta da fase de construção é esclarecer os requisitos restantes e concluir o desenvolvimento do sistema com base na arquitetura da baseline.    
+
+![construção](https://preview.ibb.co/drwXqv/construcao.png )  
     
 <h4> 6.1 Preparar o Ambiente Para Uma Iteração </h4> 
 <h5>6.1.1 - Papéis: </h5>Engenheiro de Processos, Especialista em Ferramentas
