@@ -68,25 +68,29 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
 <h5>4.2.1 - Papéis : </h5>Coordenador de Projeto
 <h5>4.2.2 - Artefatos de Entrada :</h5> Organização de Projeto
 <h5>4.2.3 - Artefatos de Saída :</h5> Plano de Riscos, Plano de Métricas, Plano de Qualidade, Planejar Fases e iterações
-<h5>4.2.4 - Descrição da Atividade:</h5> Abrange o planejamento geral para o release. Não inclui o planejamento detalhado para teste do produto     
+<h5>4.2.4 -  Atividades de Verival:</h5> VAL2, VAL3, VER3
+<h5>4.2.5 - Descrição da Atividade:</h5> Abrange o planejamento geral para o release. Não inclui o planejamento detalhado para teste do produto     
     
 <h4>4.3 Monitorar e Controlar Projeto</h4>
 <h5>4.3.1 - Papéis :</h5> Coordenador de Projeto
 <h5>4.3.2 - Artefatos de Entrada :</h5> Monitorar Status
 <h5>4.3.3 - Artefatos de Saída :</h5> Resolver Exceções e problemas, Revisão de Projeto
-<h5>4.3.4 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
+<h5>4.3.4 -  Atividades de Verival:</h5> VAL1, VAL2, VAL3, VAL5, VAL6, VER1, VER3
+<h5>4.3.5 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
     
 <h4>4.4 Desenvolver Visão Inicial </h4>
 <h5>4.4.1 - Papéis :</h5> Coordenador de Projeto
 <h5>4.4.2 - Artefatos de Entrada :</h5> Analisar Problema, Definir Escopo Inicial
 <h5>4.4.3 - Artefatos de Saída :</h5> Requisitos Iniciais
-<h5>4.4.4 - Descrição da Atividade:</h5> Abrange atividades requeridas para desenvolver a visão inicial para o projeto.
+<h5>4.4.4 -  Atividades de Verival:</h5> VAL1, VAL3, VER1, VER3
+<h5>4.4.5 - Descrição da Atividade:</h5> Abrange atividades requeridas para desenvolver a visão inicial para o projeto.
 
-<h4>4.5 Planejar Próxima Iteração </h4>
-<h5>4.5.1 - Papéis :</h5> 
-<h5>4.5.2 - Artefatos de Entrada :</h5> 
-<h5>4.5.3 - Artefatos de Saída :</h5> 
-<h5>4.5.4 - Descrição da Atividade: </h5> 
+<h4>4.5 Planejar Próxima Iteração </h4> 
+<h5>4.5.1 - Papéis :</h5> Coordenador de Projeto, Revisor de Gerenciamento
+<h5>4.5.2 - Artefatos de Entrada :</h5> Nenhum
+<h5>4.5.3 - Artefatos de Saída :</h5> Plano de Iteração
+<h5>4.5.4 -  Atividades de Verival:</h5> VAL1, VAL2. VAL3
+<h5>4.5.5 - Descrição da Atividade: </h5> Essa atividade cria um Plano de Iteração, um plano minucioso para conduzir à próxima iteração.
 
 <h3> 5. Processo de Elaboração </h3>     
 O objetivo da fase de elaboração é definir a arquitetura do sistema para fornecer uma base estável para a maior parte do projeto e diminuir o esforço de implementação na fase de construção.   
