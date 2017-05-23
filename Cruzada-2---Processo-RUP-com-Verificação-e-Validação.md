@@ -78,9 +78,10 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
 <h5>4.3.1 - Papéis :</h5> Coordenador de Projeto
 <h5>4.3.2 - Artefatos de Entrada :</h5> Monitorar Status
 <h5>4.3.3 - Artefatos de Saída :</h5> Resolver Exceções e problemas, Revisão de Projeto
-<h5>4.3.4 -  Atividades de Verival:</h5> VAL1, VAL2, VAL3, VAL5, VAL6, VER1, VER3
+<h5>4.3.4 -  Atividades de Verival:</h5> VAL1, VAL2, VAL3, VAL5, VAL6, VER1, VER3  
+<p align="justify">
 <h5>4.3.5 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
-    
+</p>
 <h4>4.4 Desenvolver Visão Inicial </h4>
 <h5>4.4.1 - Papéis :</h5> Coordenador de Projeto
 <h5>4.4.2 - Artefatos de Entrada :</h5> Analisar Problema, Definir Escopo Inicial
@@ -235,20 +236,22 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 <h5> 7.8.2 - Artefatos de Entrada : </h5>Plano de Integração de Build
 <h5> 7.8.3 - Artefatos de Saída : </h5>Unidade de Implantação
 <h5> 7.8.4 - Atividades de Verival : </h5> VAL5 , VAL6 , VAL7 , VER5 , VER6
+<p align="justify">
 <h5> 7.8.5 - Descrição da Atividade :</h5> Está atividade só é realizada após feita a última interação. Aqui entra o gerenciador de configuração como um dos papéis, pois este possui o dever de preparar o produto de software para a fase de produção, ou seja, o cliente poderá utilizar o software após esta atividade.
+</p>
 
 <h4> 7.9 - Projeto de Fechamento </h4> 
 <h5> 7.9.1 - Papéis : </h5>Coordenador de Projeto, Gerente de Revisão
 <h5> 7.9.2 - Artefatos de Entrada : </h5>Plano de Desenvolvimento de Software
 <h5> 7.9.3 - Artefatos de Saída :</h5> Registro da Revisão
 <h5> 7.9.4 - Atividades de Verival : </h5> VAL6 , VAL7, VER6
+<p align="justify">
 <h5> 7.9.5 - Descrição da Atividade : </h5> Este é o último passo deste processo, pois é nele que o coordenador do projeto e o gerente de revisão irão pegar o plano de desenvolvimento de software e irão revisar tudo o que foi utilizado como insumo humano e tecnológico, o que deu certo e o que não deu certo a fim de não cometer os mesmos erros no próximo projeto e o que deu certo ser aprimorado. Como saída desta atividade é feito o registro da revisão.
-
+</p>
 <h3> 8. Conclusão </h3>
-
+<p align="justify">
 A partir dos resultados obtidos no estudo do processo do RUP, das atividades gerais de um processo de verificação e validação de software e das atividades de verificação de validação no MPS-Br, pode-se confirmar que é possível aplicar as atividades do MPS-Br nível D de verificação e validação em um processo do RUP. O que implica no aumento da maturidade de um processo e pode consequentemente resultar em aumento da qualidade do processo.
-
-  
+</P>
 
 
 
