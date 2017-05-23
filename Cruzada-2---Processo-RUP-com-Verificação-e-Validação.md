@@ -157,7 +157,7 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 <h5> 6.3.3 - Artefatos de Saída: </h5>Build, Arquitetura Para Automatização dos Testes, Caso de Teste
 
 <h5> 6.3.4 - Atividades de Verival: </h5> VAL 4 , VAL 5 , VER 4 , VER 5
-<h5> 6.3.5 - Descrição da Atividade:</h5> A finalidade da integração do sistema é combinar a funcionalidade do modelo de implementação atualmente disponível em um build. O integrador do sistema adiciona subsistemas em incrementos e cria um build que é entregue aos testadores para fazer o teste de integração geral. O gerenciador de teste irá criar o plano de teste, o testador irá pegar a funcionalidade que o implementador criou e irá testar, baseado no plano de teste. O analista irá verificar se o que o implementador e o testador fizeram está correto e irá validar isso juntamente com o plano de teste. O engenheiro do processo, aquele que foi um dos responsáveis por todo o processo, do início ao fim, irá verificar se tudo está certo. Com todos estes passos sendo seguidos corretamente, serão gerados os casos de testes e qual será a arquitetura para automatização dos testes.
+<h5> 6.3.5 - Descrição da Atividade:</h5> A finalidade da integração do sistema é combinar a funcionalidade do modelo de implementação atualmente disponível em um build. O integrador do sistema adiciona subsistemas em incrementos e cria um build que é entregue aos testadores para fazer o teste de integração geral.
 
 <h4>  6.4 Planejar Próxima Iteração  </h4> 
 <h5> 6.4.1 - Papéis: </h5>Coordenador de Projeto, Revisor de Gerenciamento
