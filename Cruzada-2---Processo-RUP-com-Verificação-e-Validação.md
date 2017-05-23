@@ -11,7 +11,7 @@
                     <b>Matheus Figueiredo - 14/0047743</b> <br>
                     <b>Matheus Mello - 11/0017692</b> <br>   
                      <b>Victor Hugo Lopes - 13/0136581</b> <br>     
-</p>    
+</p align="justify">    
 <h3> 1. Introdução         <br>    
     
 É presente neste trabalho a proposição de um modelo de processo do RUP com as atividades do MPS-Br nível D Verificação e Validação. O estudo ocorreu devido à pergunta: "É possível modelar um processo tradicional com as atividade gerais do processo de verificação e velidação?". Através do estudo o processo foi modelado e será apresentado um processo geral com as fases do RUP e seus subprocessos além da descrição de cada atividade, os papéis responsáveis, artefatos de entrada e saída e quais atividades do MPS-Br podem acontecer nas atividades indicadas. As atividades do MPS-Br, que são bem parecidas com o processo genérico de verificação e validãção, estão explicadas logo abaixo na área de Acrônimos. No tópico sequinte é apresentado o processo geral e os subprocessos com suas definições. </br>
