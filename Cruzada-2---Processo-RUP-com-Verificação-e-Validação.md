@@ -163,18 +163,18 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 
 <h4>  6.3 Integrar e Testar  </h4> 
 <h5> 6.3.1 - Papéis: </h5>Designer de Teste, Analista de Teste, Testador, Gerenciador de Teste, Implementador, Integrador, Engenheiro do Processo
-<h5> 6.3.2 - Artefatos de Entrada: </h5>Subsistemas de Implementação, Plano de Integração da Build, Plano de Teste
+<h5> 6.3.2 - Artefatos de Entrada: </h5> <p align="justify">Subsistemas de Implementação, Plano de Integração da Build, Plano de Teste </p>
 <h5> 6.3.3 - Artefatos de Saída: </h5>Build, Arquitetura Para Automatização dos Testes, Caso de Teste
 
 <h5> 6.3.4 - Atividades de Verival: </h5> VAL 4 , VAL 5 , VER 4 , VER 5
-<h5> 6.3.5 - Descrição da Atividade:</h5> A finalidade da integração do sistema é combinar a funcionalidade do modelo de implementação atualmente disponível em um build. O integrador do sistema adiciona subsistemas em incrementos e cria um build que é entregue aos testadores para fazer o teste de integração geral.
+<h5> 6.3.5 - Descrição da Atividade:</h5> <p align="justify"> A finalidade da integração do sistema é combinar a funcionalidade do modelo de implementação atualmente disponível em um build. O integrador do sistema adiciona subsistemas em incrementos e cria um build que é entregue aos testadores para fazer o teste de integração geral. </p>
 
 <h4>  6.4 Planejar Próxima Iteração  </h4> 
 <h5> 6.4.1 - Papéis: </h5>Coordenador de Projeto, Revisor de Gerenciamento
 <h5> 6.4.2 - Artefatos de Entrada: </h5>Plano de Iteração, Plano de Desenvolvimento de Software
 <h5> 6.4.3 - Artefatos de Saída: </h5>Plano de Iteração
 <h5> 6.4.4 - Atividades de Verival: </h5> VAL1 , VAL2 , VAL3 , VER1 , VER2, VER3
-<h5> 6.4.5 - Descrição da Atividade: </h5>O gerente do projeto compara o custo real, a programação e o conteúdo da iteração com o plano de iteração, determina se haverá necessidade de retrabalho, e caso positivo atribui-o a iterações futuras, atualiza a lista de riscos, o plano do projeto e prepara o plano da próxima iteração. Convém considerar aqui os números sobre a produtividade, o tamanho do código e o tamanho do banco de dados. O gerente do projeto, em cooperação com o engenheiro do processo e o especialista na ferramenta, avalia o processo e a utilização de ferramentas. As lições aprendidas serão usadas na preparação do ambiente para a próxima iteração.
+<h5> 6.4.5 - Descrição da Atividade: </h5> <p align="justify">O gerente do projeto compara o custo real, a programação e o conteúdo da iteração com o plano de iteração, determina se haverá necessidade de retrabalho, e caso positivo atribui-o a iterações futuras, atualiza a lista de riscos, o plano do projeto e prepara o plano da próxima iteração. Convém considerar aqui os números sobre a produtividade, o tamanho do código e o tamanho do banco de dados. O gerente do projeto, em cooperação com o engenheiro do processo e o especialista na ferramenta, avalia o processo e a utilização de ferramentas. As lições aprendidas serão usadas na preparação do ambiente para a próxima iteração. </p>
 
 <h3> 7. Processo de Transição </h3>    
 
@@ -185,59 +185,59 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 <h5> 7.1.2 - Artefatos de Entrada : </h5>Plano de Desenvolvimento de Software
 <h5> 7.1.3 - Artefatos de Saída : </h5>Controles de Mudanças, Ferramentas
 <h5> 7.1.4 - Atividades de Verival : </h5>VER1, VER2, VER3, VAL1, VAL2, VAL3
-<h5> 7.1.5 - Descrição da Atividade : </h5>O objetivo desta é que sejam levantadas as ferramentas e o processo necessário para a construção do software. Então o plano de desenvolvimento de software entrando como o artefato de entrada para desenvolver esta atividade e tendo como saídas os planos de controle de mudanças e as possíveis ferramentas que serão utilizadas. 
+<h5> 7.1.5 - Descrição da Atividade : </h5> <p align="justify">O objetivo desta é que sejam levantadas as ferramentas e o processo necessário para a construção do software. Então o plano de desenvolvimento de software entrando como o artefato de entrada para desenvolver esta atividade e tendo como saídas os planos de controle de mudanças e as possíveis ferramentas que serão utilizadas.  </p>
 
 <h4> 7.2 - Planejar Uma Implantação</h4>
 <h5> 7.2.1 - Papéis : </h5>Gerenciador de Implantação
 <h5> 7.2.2 - Artefatos de Entrada : </h5>Plano de Interação
 <h5> 7.2.3 - Artefatos de Saída : </h5>Plano de Implementação, Lista de Materiais
 <h5> 7.2.4 - Atividades de Verival : </h5>VER2, VER3, VAL2, VAL3
-<h5> 7.2.5 - Descrição da Atividade : </h5>O gerenciador de implantação possui o dever de verificar o que é necessário para implantar o processo no desenvolvimento do software proposto, e usa as informações do plano de interação como base desta atividade. Após realizar sua atividade fim, serão gerados o plano de implementação que será utilizado ao longo deste processo e a lista de materiais.
+<h5> 7.2.5 - Descrição da Atividade : </h5> <p align="justify">O gerenciador de implantação possui o dever de verificar o que é necessário para implantar o processo no desenvolvimento do software proposto, e usa as informações do plano de interação como base desta atividade. Após realizar sua atividade fim, serão gerados o plano de implementação que será utilizado ao longo deste processo e a lista de materiais. </p>
 
 <h4> 7.3 - Corrigir Defeitos Em Componentes</h4>
 <h5> 7.3.1 - Papéis : </h5>Integrador, Implementador, Revisor Técnico
 <h5> 7.3.2 - Artefatos de Entrada : </h5>Classe de Testabilidade
 <h5> 7.3.3 - Artefatos de Saída : </h5>Plano de Integração da Build, Registro da Revisão
 <h5> 7.3.4 - Atividades de Verival : </h5>VER 5 , VER 6 , VAL6 , 
-<h5> 7.3.5 - Descrição da Atividade : </h5> Este ponto é de extrema importância, pois é nele que são verificados se até o momento tudo está saindo conforme o planejado nas fases anteriores. O integrador possui o dever de unir o implementador, que  é aquele que irá fazer o produto de software como um todo, tirando a parte de gerência, ao revisor técnico que possui o dever técnico de verificar e validar se o que o implementador está fazendo, está sendo feito certo e da maneira correta.
+<h5> 7.3.5 - Descrição da Atividade : </h5> <p align="justify">Este ponto é de extrema importância, pois é nele que são verificados se até o momento tudo está saindo conforme o planejado nas fases anteriores. O integrador possui o dever de unir o implementador, que  é aquele que irá fazer o produto de software como um todo, tirando a parte de gerência, ao revisor técnico que possui o dever técnico de verificar e validar se o que o implementador está fazendo, está sendo feito certo e da maneira correta. </p>
 
 
 
 <h4> 7.4 - Integrar e Testar</h4>
-<h5> 7.4.1 - Papéis : </h5>Designer de Teste, Analista de Teste, Testador, Gerenciador de Teste, Implementador, Integrador, Engenheiro do Processo
+<h5> 7.4.1 - Papéis : </h5> <p align="justify"> Designer de Teste, Analista de Teste, Testador, Gerenciador de Teste, Implementador, Integrador, Engenheiro do Processo </p>
 <h5> 7.4.2 - Artefatos de Entrada : </h5>Plano de Integração da Build, Plano de Teste
 <h5> 7.4.3 - Artefatos de Saída : </h5>Arquitetura Para Automatização dos Testes, Caso de Teste
 <h5> 7.4.4 - Atividades de Verival : </h5>VAL 4 , VAL 5 , VER 4 , VER 5
-<h5> 7.4.5 - Descrição da Atividade : </h5>Para aumentar a qualidade do software e mais uma vez verificar e validar se tudo o que foi planejado está saindo da maneira correta, devem ser realizados os testes sobre o produto de software. O implementador possui a função de criar a funcionalidade do software, o gerenciador de teste irá criar o plano de teste, o testador irá pegar a funcionalidade que o implementador criou e irá testar, baseado no plano de teste. O analista irá verificar se o que o implementador e o testador fizeram está correto e irá validar isso juntamente com o plano de teste. O engenheiro do processo, aquele que foi um dos responsáveis por todo o processo, do início ao fim, irá verificar se tudo está certo. Com todos estes passos sendo seguidos corretamente, serão gerados os casos de testes e qual será a arquitetura para automatização dos testes.
+<h5> 7.4.5 - Descrição da Atividade : </h5> <p align="justify">Para aumentar a qualidade do software e mais uma vez verificar e validar se tudo o que foi planejado está saindo da maneira correta, devem ser realizados os testes sobre o produto de software. O implementador possui a função de criar a funcionalidade do software, o gerenciador de teste irá criar o plano de teste, o testador irá pegar a funcionalidade que o implementador criou e irá testar, baseado no plano de teste. O analista irá verificar se o que o implementador e o testador fizeram está correto e irá validar isso juntamente com o plano de teste. O engenheiro do processo, aquele que foi um dos responsáveis por todo o processo, do início ao fim, irá verificar se tudo está certo. Com todos estes passos sendo seguidos corretamente, serão gerados os casos de testes e qual será a arquitetura para automatização dos testes. </p>
  
 <h4> 7.5 - Gerenciar Teste de Aceitação</h4>
-<h5> 7.5.1 - Papéis : </h5>Gerenciador de Implantação, Administrador de Sistemas, Testador, Analista de Teste
+<h5> 7.5.1 - Papéis : </h5> <p align="justify">Gerenciador de Implantação, Administrador de Sistemas, Testador, Analista de Teste </p>
 <h5> 7.5.2 - Artefatos de Entrada : </h5>Plano de Aceitação do Produto
 <h5> 7.5.3 - Artefatos de Saída : </h5>Resultados do Testes
 <h5> 7.5.4 - Atividades de Verival : </h5>VAL 5 , VAL 6 , VAL 7, VER 5 , VER 6
-<h5> 7.5.5 - Descrição da Atividade : </h5>Como no passo anterior, agora serão feitos os testes de aceitação. Este ponto do processo é de suma importância para aumentar a qualidade do produto de software, então o testador e o analista de testes serão avaliados pelo gerenciador de implantação e o administrador de sistemas para atender todos os casos possíveis que o usuário pode colocar no sistema sem que o sistema apresente falhas. O plano de aceitação do produto foi um dos planos criados na atividade anterior, logo ele será o artefato de entrada desta atividade e o artefato de saída será os resultados dos testes realizados nesta atividade.
+<h5> 7.5.5 - Descrição da Atividade : </h5> <p align="justify">Como no passo anterior, agora serão feitos os testes de aceitação. Este ponto do processo é de suma importância para aumentar a qualidade do produto de software, então o testador e o analista de testes serão avaliados pelo gerenciador de implantação e o administrador de sistemas para atender todos os casos possíveis que o usuário pode colocar no sistema sem que o sistema apresente falhas. O plano de aceitação do produto foi um dos planos criados na atividade anterior, logo ele será o artefato de entrada desta atividade e o artefato de saída será os resultados dos testes realizados nesta atividade. </p>
 
 <h4> 7.6 - Produto de Teste Beta</h4>
 <h5> 7.6.1 - Papéis : </h5>Gerenciador de Implantação
 <h5> 7.6.2 - Artefatos de Entrada : </h5>Unidade de Implantação
 <h5> 7.6.3 - Artefatos de Saída : </h5>Controle de Mudanças
 <h5> 7.6.4 - Atividades de Verival : </h5>VAL4 , VAL 5 
-<h5> 7.6.5 - Descrição da Atividade : </h5>O gerenciador de implantação é o único papel desta atividade, e ele possui o dever de pegar a unidade de implantação e fazer o plano de controle de mudanças. Além de entregar o produto a alguns usuários finais para que os mesmos possam usar e encontrar mais erros, falhas e defeitos que o software contém para que possam ser revisados. Esta atividade serve para validar que o produto atende as necessidades do usuário no seu contexto do dia a dia.
+<h5> 7.6.5 - Descrição da Atividade : </h5> <p align="justify">O gerenciador de implantação é o único papel desta atividade, e ele possui o dever de pegar a unidade de implantação e fazer o plano de controle de mudanças. Além de entregar o produto a alguns usuários finais para que os mesmos possam usar e encontrar mais erros, falhas e defeitos que o software contém para que possam ser revisados. Esta atividade serve para validar que o produto atende as necessidades do usuário no seu contexto do dia a dia. </p>
 
 <h4> 7.7 - Planejar Próxima Iteração</h4>
 <h5> 7.7.1 - Papéis : </h5>Coordenador de Projeto, Revisor de Gerenciamento
 <h5> 7.7.2 - Artefatos de Entrada : </h5>Plano de Interação, Plano de Desenvolvimento de Software
 <h5> 7.7.3 - Artefatos de Saída : </h5>Plano de Interação
 <h5> 7.7.4 - Atividades de Verival : </h5> VAL1 , VAL2 , VAL3 , VER1 , VER2, VER3
-<h5> 7.7.5 - Descrição da Atividade : </h5>O coordenador do projeto, juntamente com o revisor irão verificar se é necessário mais uma interação para que seja concluído o produto de software, e é claro que o revisor possui o dever qual foram os pontos bons e ruins desta interação. Para realizar esta atividade, são utilizados os planos de interação e o de desenvolvimento de software. Como saída é feito o plano de interação.
+<h5> 7.7.5 - Descrição da Atividade : </h5>O  <p align="justify">coordenador do projeto, juntamente com o revisor irão verificar se é necessário mais uma interação para que seja concluído o produto de software, e é claro que o revisor possui o dever qual foram os pontos bons e ruins desta interação. Para realizar esta atividade, são utilizados os planos de interação e o de desenvolvimento de software. Como saída é feito o plano de interação.  </p>
 
 <h4> 7.8 - Criar Produto Para Liberação </h4>
 <h5> 7.8.1 - Papéis : </h5>Gerenciador de Implantação, Gerenciador de Configuração
 <h5> 7.8.2 - Artefatos de Entrada : </h5>Plano de Integração de Build
 <h5> 7.8.3 - Artefatos de Saída : </h5>Unidade de Implantação
 <h5> 7.8.4 - Atividades de Verival : </h5> VAL5 , VAL6 , VAL7 , VER5 , VER6
-<p align="justify">
-<h5> 7.8.5 - Descrição da Atividade :</h5> Está atividade só é realizada após feita a última interação. Aqui entra o gerenciador de configuração como um dos papéis, pois este possui o dever de preparar o produto de software para a fase de produção, ou seja, o cliente poderá utilizar o software após esta atividade.
+
+<h5> 7.8.5 - Descrição da Atividade :</h5> <p align="justify"> Está atividade só é realizada após feita a última interação. Aqui entra o gerenciador de configuração como um dos papéis, pois este possui o dever de preparar o produto de software para a fase de produção, ou seja, o cliente poderá utilizar o software após esta atividade.
 </p>
 
 <h4> 7.9 - Projeto de Fechamento </h4> 
