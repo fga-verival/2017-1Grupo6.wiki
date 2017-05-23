@@ -64,15 +64,15 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
 <h4> 4.1 Preparar Ambientes do Projeto</h4>
 <h5> 4.1.1 - Papéis :</h5> Engenheiro de Processos
 <h5> 4.1.2 - Artefatos de Entrada :</h5> Processo de Desenvolvimento
-<h5>4.1.3 - Artefatos de Saída :</h5> Selecionar e adquirir ferramentas, Preparar diretrizes para o projeto
-<h5>4.1.4 - Descrição da Atividade:</h5>  Essa tarefa é onde o processo de desenvolvimento é personalizado para atingir as necessidades específicas do projeto.        
+<h5>4.1.3 - Artefatos de Saída :</h5> <p align="justify"> Selecionar e adquirir ferramentas, Preparar diretrizes para o projeto </p>
+<h5>4.1.4 - Descrição da Atividade:</h5> <p align="justify">  Essa tarefa é onde o processo de desenvolvimento é personalizado para atingir as necessidades específicas do projeto.   </p>     
       
 <h4>4.2 Definir Planos do Projeto</h4>
 <h5>4.2.1 - Papéis : </h5>Coordenador de Projeto
 <h5>4.2.2 - Artefatos de Entrada :</h5> Organização de Projeto
 <h5>4.2.3 - Artefatos de Saída :</h5> Plano de Riscos, Plano de Métricas, Plano de Qualidade, Planejar Fases e iterações
 <h5>4.2.4 -  Atividades de Verival:</h5> VAL2, VAL3, VER3
-<h5>4.2.5 - Descrição da Atividade:</h5> Abrange o planejamento geral para o release. Não inclui o planejamento detalhado para teste do produto     
+<h5>4.2.5 - Descrição da Atividade:</h5>  <p align="justify"> Abrange o planejamento geral para o release. Não inclui o planejamento detalhado para teste do produto  </p>    
     
 <h4>4.3 Monitorar e Controlar Projeto</h4>
 <h5>4.3.1 - Papéis :</h5> Coordenador de Projeto
@@ -80,24 +80,26 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
 <h5>4.3.3 - Artefatos de Saída :</h5> Resolver Exceções e problemas, Revisão de Projeto
 <h5>4.3.4 -  Atividades de Verival:</h5> VAL1, VAL2, VAL3, VAL5, VAL6, VER1, VER3  
 <p align="justify">
-<h5>4.3.5 - Descrição da Atividade:</h5> Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.    
+<h5>4.3.5 - Descrição da Atividade:</h5> <p align="justify">Essa atividade captura o trabalho diário e contínuo do Coordenador de Projeto, incluindo monitoramento de status do projeto, relatório para envolvidos e lidando com problemas.     </p>
 </p>
 <h4>4.4 Desenvolver Visão Inicial </h4>
 <h5>4.4.1 - Papéis :</h5> Coordenador de Projeto
 <h5>4.4.2 - Artefatos de Entrada :</h5> Analisar Problema, Definir Escopo Inicial
 <h5>4.4.3 - Artefatos de Saída :</h5> Requisitos Iniciais
 <h5>4.4.4 -  Atividades de Verival:</h5> VAL1, VAL3, VER1, VER3
-<h5>4.4.5 - Descrição da Atividade:</h5> Abrange atividades requeridas para desenvolver a visão inicial para o projeto.
+<h5>4.4.5 - Descrição da Atividade:</h5> <p align="justify">Abrange atividades requeridas para desenvolver a visão inicial para o projeto. </p>
 
 <h4>4.5 Planejar Próxima Iteração </h4> 
 <h5>4.5.1 - Papéis :</h5> Coordenador de Projeto, Revisor de Gerenciamento
 <h5>4.5.2 - Artefatos de Entrada :</h5> Nenhum
 <h5>4.5.3 - Artefatos de Saída :</h5> Plano de Iteração
 <h5>4.5.4 -  Atividades de Verival:</h5> VAL1, VAL2. VAL3
-<h5>4.5.5 - Descrição da Atividade: </h5> Essa atividade cria um Plano de Iteração, um plano minucioso para conduzir à próxima iteração.
+<h5>4.5.5 - Descrição da Atividade: </h5> <p align="justify">Essa atividade cria um Plano de Iteração, um plano minucioso para conduzir à próxima iteração. </p>
 
-<h3> 5. Processo de Elaboração </h3>     
+<h3> 5. Processo de Elaboração </h3>   
+<p align="justify">  
 O objetivo da fase de elaboração é definir a arquitetura do sistema para fornecer uma base estável para a maior parte do projeto e diminuir o esforço de implementação na fase de construção.   
+</p>
 
 ![iniciacao](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/Elaboracao.png )    
     
@@ -105,26 +107,26 @@ O objetivo da fase de elaboração é definir a arquitetura do sistema para forn
 <h5>5.1.1 - Papéis : </h5> Engenheiro de Processos, Especialista em Ferramentas
 Redator Técnico 
 <h5>5.1.2 - Artefatos de Entrada : </h5> Plano de Desenvolvimento de Software
-<h5>5.1.3 - Artefatos de Saída : </h5> Templates Específicos do Projeto, Manual de Guia de Estilo , Ferramentas, Diretrizes Específicas do Projeto
-<h5>5.1.4 - Descrição da Atividade: </h5> Essa atividade prepara o ambiente de desenvolvimento de um projeto para a iteração atual, onde o ambiente de desenvolvimento inclui processo e ferramentas.
+<h5>5.1.3 - Artefatos de Saída : </h5> <p align="justify"> Templates Específicos do Projeto, Manual de Guia de Estilo , Ferramentas, Diretrizes Específicas do Projeto </p>
+<h5>5.1.4 - Descrição da Atividade: </h5> <p align="justify"> Essa atividade prepara o ambiente de desenvolvimento de um projeto para a iteração atual, onde o ambiente de desenvolvimento inclui processo e ferramentas. </p>
 
 
 <h4>5.2 Revisar e Concluir Planos do Projeto </h4>
 <h5>5.2.1 - Papéis : </h5> Coordenador de Projeto,  Management Reviewer
-<h5>5.2.2 - Artefatos de Entrada : </h5> Lista de Riscos, Caso de Negócio, Visão, Especificação de Requisitos de Software
-<h5>5.2.3 - Artefatos de Saída : </h5> Plano de Medidas, Plano de Aceitação do Produto, Plano de Desenvolvimento de Software, Plano de Garantia de Qualidade, Registro de Revisão 
+<h5>5.2.2 - Artefatos de Entrada : </h5> <p align="justify"> Lista de Riscos, Caso de Negócio, Visão, Especificação de Requisitos de Software </p>
+<h5>5.2.3 - Artefatos de Saída : </h5> <p align="justify">Plano de Medidas, Plano de Aceitação do Produto, Plano de Desenvolvimento de Software, Plano de Garantia de Qualidade, Registro de Revisão </p> 
 <h5>5.2.4 -  Atividades de Verival: </h5> VER1, VER2, VER3, VER4, VER5, VER6, VAL1, VAL2
-<h5>5.2.5 - Descrição da Atividade:</h5> Esse padrão, ou o conjunto de atividades, agrupa todo o planejamento geral para um release em conjunto com um padrão. Sendo o foco nesta fase revisar e concluir o planejamento geral.
+<h5>5.2.5 - Descrição da Atividade:</h5>  <p align="justify"> Esse padrão, ou o conjunto de atividades, agrupa todo o planejamento geral para um release em conjunto com um padrão. Sendo o foco nesta fase revisar e concluir o planejamento geral.
 Um dos artefatos de saída desta atividade é a conclusão do Plano de Aceitação do Produto, que  descreve como o cliente avaliará os artefatos do produto liberado de um projeto para determinar se eles atendem a um conjunto predefinido de critérios de aceitação. Ele detalha esses critérios de aceitação e identifica as tarefas de aceitação do produto (incluindo a identificação dos casos de teste que precisam ser desenvolvidos) que serão executadas e receberão as responsabilidades e os recursos necessários.
 Outro artefato importante é Plano de Garantia de Qualidade, esse artefato fornece uma visão clara de como a qualidade do produto, do artefato e do processo será garantida. Ele contém o Plano de Revisão e Auditoria e faz referência a uma série de outros artefatos desenvolvidos durante a fase de Iniciação. Ele é mantido no decorrer do projeto. 
-O Plano de Medidas que define as metas de medição, as métricas associadas e as métricas primitivas a serem coletadas no projeto para monitorar seu andamento, também é concluído nesta fase. 
+O Plano de Medidas que define as metas de medição, as métricas associadas e as métricas primitivas a serem coletadas no projeto para monitorar seu andamento, também é concluído nesta fase.  </p>
 
 
 <h4> 5.3 Definir uma sugestão de Arquitetura </h4>
 <h5>5.3.1 - Papéis : </h5> Analista de Sistemas, Arquiteto de Software
 <h5>5.3.2 - Artefatos de Entrada : </h5>Modelo de Análise, Especificações Suplementares, Modelo de Casos de Uso, Visão
 <h5>5.3.3 - Artefatos de Saída :</h5> Modelo de Análise, Modelo de Casos de Uso, Documento de Arquitetura de Software
-<h5>5.3.4 - Descrição da Atividade:</h5> Essa atividade cria um um esboço inicial da arquitetura de software. Esta atividade tem as seguintes metas: Definir um conjunto inicial de elementos arquiteturalmente significativos para ser utilizado como a base para análise; Definir um conjunto inicial de mecanismos de análise; Definir a divisão em camadas e organização iniciais do sistema; Definir as realizações de caso de uso que serão tratadas na iteração atual; Identificar classes de análise a partir dos casos de uso arquiteturalmente significativos; Atualizar as realizações de caso de uso com as interações das classes de análise
+<h5>5.3.4 - Descrição da Atividade:</h5> <p align="justify">Essa atividade cria um um esboço inicial da arquitetura de software. Esta atividade tem as seguintes metas: Definir um conjunto inicial de elementos arquiteturalmente significativos para ser utilizado como a base para análise; Definir um conjunto inicial de mecanismos de análise; Definir a divisão em camadas e organização iniciais do sistema; Definir as realizações de caso de uso que serão tratadas na iteração atual; Identificar classes de análise a partir dos casos de uso arquiteturalmente significativos; Atualizar as realizações de caso de uso com as interações das classes de análise </p>
 
 
 <h4> 5.4 Refinar Arquitetura </h4>
@@ -132,8 +134,8 @@ O Plano de Medidas que define as metas de medição, as métricas associadas e a
 <h5>5.4.2 - Artefatos de Entrada : </h5>Documento de Arquitetura de Software
 <h5>5.4.3 - Artefatos de Saída : </h5>Documento de Arquitetura de Software, Registro de Revisão, Modelo de Implantação 
 <h5>5.4.4 -  Atividades de Verival:</h5>VER3, VER4, VER5,VER6
-<h5>5.4.5 - Descrição da Atividade: </h5>Essa atividade conclui a arquitetura. Esta atividade: Fornece a transição natural das atividades de análise para as atividades de design, identificando os elementos de design apropriados dos elementos de análise, os mecanismos de design apropriados dos mecanismos de análise relacionados. Descreve a organização da arquitetura de tempo de execução e de implantação do sistema. Organiza o modelo de implementação para efetuar a transição total entre o design e a implementação. 
-Esta atividade também incluir uma subatividade onde a Revisão da Arquitetura é realizada por um Revisor técnico capacitado. 
+<h5>5.4.5 - Descrição da Atividade: </h5> <p align="justify">Essa atividade conclui a arquitetura. Esta atividade: Fornece a transição natural das atividades de análise para as atividades de design, identificando os elementos de design apropriados dos elementos de análise, os mecanismos de design apropriados dos mecanismos de análise relacionados. Descreve a organização da arquitetura de tempo de execução e de implantação do sistema. Organiza o modelo de implementação para efetuar a transição total entre o design e a implementação. 
+Esta atividade também incluir uma subatividade onde a Revisão da Arquitetura é realizada por um Revisor técnico capacitado. </p>
 
 <h4> 5.5 Planejar Próxima Iteração </h4>
 <h5>5.5.1 - Papéis : </h5> Coordenador de Projeto, Revisor de Gerenciamento
