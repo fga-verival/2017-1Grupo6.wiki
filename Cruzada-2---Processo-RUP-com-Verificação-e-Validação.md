@@ -60,6 +60,7 @@ A meta dominante da fase de iniciação é atingir o consenso entre todos os env
  </p>        
     
 ![iniciacao](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/print_iniciação.png)
+[Clique aqui para visualizar a imagem aumentada](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/print_iniciação.png)
 
 <h4> 4.1 Preparar Ambientes do Projeto</h4>
 <h5> 4.1.1 - Papéis :</h5> Engenheiro de Processos
@@ -102,6 +103,7 @@ O objetivo da fase de elaboração é definir a arquitetura do sistema para forn
 </p>
 
 ![iniciacao](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/Elaboracao.png )    
+[Clique aqui para visualizar a imagem aumentada](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/Elaboracao.png)
     
 <h4>5.1 Preparar o Ambiente Para Uma Interação </h4>
 <h5>5.1.1 - Papéis : </h5> Engenheiro de Processos, Especialista em Ferramentas
@@ -148,6 +150,7 @@ Esta atividade também incluir uma subatividade onde a Revisão da Arquitetura �
 A meta da fase de construção é esclarecer os requisitos restantes e concluir o desenvolvimento do sistema com base na arquitetura da baseline.    
 
 ![construção](https://preview.ibb.co/drwXqv/construcao.png )  
+[Clique aqui para visualizar a imagem aumentada](https://preview.ibb.co/drwXqv/construcao.png)
     
 <h4> 6.1 Preparar o Ambiente Para Uma Iteração </h4> 
 <h5>6.1.1 - Papéis: </h5>Engenheiro de Processos, Especialista em Ferramentas
@@ -180,7 +183,8 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 
 <h3> 7. Processo de Transição </h3>    
 
-![transicao](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/transição.png)        
+![transicao](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/transição.png) 
+[Clique aqui para visualizar a imagem aumentada](https://raw.githubusercontent.com/wiki/fga-verival/2017-1Grupo6/image/transição.png)       
     
 <h4> 7.1 Preparar o Ambiente Para Uma Interação</h4>
 <h5> 7.1.1 - Papéis :</h5> Engenheiro de Processo, Redator Técnico, Especialista em ferramentas 
