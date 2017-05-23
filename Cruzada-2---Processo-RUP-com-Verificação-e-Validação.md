@@ -245,8 +245,8 @@ A meta da fase de construção é esclarecer os requisitos restantes e concluir 
 <h5> 7.9.2 - Artefatos de Entrada : </h5>Plano de Desenvolvimento de Software
 <h5> 7.9.3 - Artefatos de Saída :</h5> Registro da Revisão
 <h5> 7.9.4 - Atividades de Verival : </h5> VAL6 , VAL7, VER6
-<p align="justify">
-<h5> 7.9.5 - Descrição da Atividade : </h5> Este é o último passo deste processo, pois é nele que o coordenador do projeto e o gerente de revisão irão pegar o plano de desenvolvimento de software e irão revisar tudo o que foi utilizado como insumo humano e tecnológico, o que deu certo e o que não deu certo a fim de não cometer os mesmos erros no próximo projeto e o que deu certo ser aprimorado. Como saída desta atividade é feito o registro da revisão.
+
+<h5> 7.9.5 - Descrição da Atividade : </h5> <p align="justify"> Este é o último passo deste processo, pois é nele que o coordenador do projeto e o gerente de revisão irão pegar o plano de desenvolvimento de software e irão revisar tudo o que foi utilizado como insumo humano e tecnológico, o que deu certo e o que não deu certo a fim de não cometer os mesmos erros no próximo projeto e o que deu certo ser aprimorado. Como saída desta atividade é feito o registro da revisão.
 </p>
 <h3> 8. Conclusão </h3>
 <p align="justify">
