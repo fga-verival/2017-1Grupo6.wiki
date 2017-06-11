@@ -253,27 +253,30 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 **Casos de Testes**
 
 
-| ID                                            | 001                                                                                                                                                                                             |
-|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | CT001 - Testar Lista de Tarefas                                                                                                                                                                 |
-| Objetivo                                      | Testar se a lista de tarefas é exibida ao usuário da maneira especificada                                                                                                                       |
-| Requisito                                     | 4.1    Fluxo Básico – Manter Tarefa                                                                                                                                                             |
-|                                               |                                                                                                                                                                                                 |
-| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                  |
-| Nível                                         | Funcional(Sistema)                                                                                                                                                                              |
-| Técnica                                       | Caixa Preta                                                                                                                                                                                     |
-| Ambiente                                      | Ambiente de Testes                                                                                                                                                                              |
-| Papéis Responsáveis                           | Testador                                                                                                                                                                                        |
-| Pré-Condições                                 | O ator deve estar logado no sistema.    O ator deve ter algum projeto criado.                                                                                                                   |
-| Procedimento                                  | 1. Clicar em um projeto cadastrado                                                                                                                                                              |
-| Resultado Esperado                            | 1. O sistema deverá abrir a página do projeto selecionado e deverá listar todas as tarefas cadastradas para aquele projeto e deverá exibir dados da RN2: [RN02.1]Descrição, [RN02.2]Agendamento |
-| Status                                        |                                                                                                                                                                                                 |
-| Descrição do Defeito ou Falha                 |                                                                                                                                                                                                 |
-| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração 
+| ID                                            | 1                                                                                                                                                                                                  |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT001 - Testar Lista de Tarefas                                                                                                                                                                    |
+| Objetivo                                      | Testar se a lista de tarefas é exibida ao usuário da maneira especificada                                                                                                                          |
+| Requisito                                     | 4.1    Fluxo Básico – Manter Tarefa                                                                                                                                                                |
+|                                               |                                                                                                                                                                                                    |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
+|                                               | O ator deve ter algum projeto criado.                                                                                                                                                              |
+| Procedimento                                  | 1. Clicar em um projeto cadastrado                                                                                                                                                                 |
+| Resultado Esperado                            | 1. O sistema deverá abrir a página do projeto selecionado, que deverá listar todas as tarefas cadastradas para aquele projeto e deverá exibir dados da RN2: [RN02.1]Descrição, [RN02.2]Agendamento |
+| Status                                        |                                                                                                                                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                                                                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                                                                                |
+
+
 
 
 | ID                                            | 2                                                                                                                                    |
-|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT002 - Testar Cadastro de Tarefa                                                                                                    |
 | Objetivo                                      | Testar o cadastro de uma tarefa sem o preenchimento do campo obrigatório : Descrição                                                 |
 | Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                         |
@@ -294,7 +297,7 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                  |
 
 | ID                                            | 3                                                                                                                                |
-|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT003 - Testar Cadastro de Tarefa                                                                                                |
 | Objetivo                                      | Testar o cadastro de tarefas funciona da maneira especificada                                                                    |
 | Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                     |
@@ -314,7 +317,7 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                              |
 
 | ID                                            | 4                                                                                                                                  |
-|-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT004 - Testar Cadastro de Tarefa                                                                                                  |
 | Objetivo                                      | Testar se uma tarefa pode ser cadastrada sem o preenchimento do campo de agendamento                                               |
 | Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                       |
@@ -334,7 +337,7 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                |
 
 | ID                                            | 5                                                                                  |
-|-----------------------------------------------|------------------------------------------------------------------------------------|
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT004 - Testar o Cancelamento do Cadastro de Tarefa                                |
 | Objetivo                                      | Testar se uma tarefa pode ser cancelada depois de clicar para adicionar uma tarefa |
 | Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                       |
