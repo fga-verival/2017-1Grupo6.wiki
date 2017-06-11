@@ -206,8 +206,25 @@ No passo (A9.1):
 (E1.1)	O usuário confirma a mensagem;
 
 (E1.2)	O caso de uso retorna ao passo P3 do fluxo principal.
- 
 
+### 5.    Regras de Negócio
+
+**[RN1]   Informações utilizadas nas telas**
+
+ 
+| Nome do Campo         | Tipo (Tamanho) | Descrição                                             | Regras do Campo                                                                                                                                                                                                                                                                                                           |
+|-----------------------|----------------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [RN1.1]Descrição N.A. | Alfanumérico   | Descrição da Tarefa que deve ser executada            | N.A.                                                                                                                                                                                                                                                                                                                      |
+| [RN1.2]Agendamento    | Alfanumérico   | Data de conclusão agendada para a conclusão da tarefa | -Além de datas no formato Ex: 12/01/2018, também deverão ser aceitas as seguintes informações: Amanhã, Hoje, Na próxima semana, No próximo Mês , Nomes da semana e nomes de meses.,- Depois de inserida a data o sistema deverá,deverá calcular o tempo restante em dias para conclusão da tarefa e exibir junto a data.. |
+| [RN1.3],Prioridade    | Radio Button   | Nível de prioridade da tarefa                         | Os níveis de prioridade e suas cores são: Nível 1 (Vermelho)Nível 2 (Laranja)Nível 3 (Amarelo)Nível 4 (Branco)O RadioButton de conclusão deverá ser da cor da prioridade selecionada para a tarefa                                                                                                                        |
+
+**[RN2]   Dados da lista de tarefas**
+
+| Nome do Campo         | Obrigatório | Somente Leitura | Observação   |
+|-----------------------|-------------|-----------------|--------------|
+| [RN2.1]Descrição N.A. | X           |                 | Ver: [RN1.1] |
+| [RN2.2]Agendamento    |             |                 | Ver: [RN1.2] |
+| [RN2.3]Prioridade    |             |                 | Ver: [RN1.3] |
 
 # 3. Estratégia de testes para a funcionalidade escolhida 
 ## 3.1 Níveis de testes
