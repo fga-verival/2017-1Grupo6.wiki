@@ -247,6 +247,108 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 ## 3.4 Ferramentas usadas
 ## 3.5 Ambientes de testes a serem estabelecidos
 ## 3.6 Roteiro de testes 
-(indiquem como foram construídos os casos de testes è comem
-com as ideias de testes e discutam os casos de testes estabelecidos. Atentem para
-o template discutido em sala de aula. Caso existam melhorias no template discutam 
+
+### 3.6.1 Testes de Sistema/Testes Funcionais
+
+**Casos de Testes**
+
+
+| ID                                            | 001                                                                                                                                                                                             |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT001 - Testar Lista de Tarefas                                                                                                                                                                 |
+| Objetivo                                      | Testar se a lista de tarefas é exibida ao usuário da maneira especificada                                                                                                                       |
+| Requisito                                     | 4.1    Fluxo Básico – Manter Tarefa                                                                                                                                                             |
+|                                               |                                                                                                                                                                                                 |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                  |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                              |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                     |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                              |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                        |
+| Pré-Condições                                 | O ator deve estar logado no sistema.    O ator deve ter algum projeto criado.                                                                                                                   |
+| Procedimento                                  | 1. Clicar em um projeto cadastrado                                                                                                                                                              |
+| Resultado Esperado                            | 1. O sistema deverá abrir a página do projeto selecionado e deverá listar todas as tarefas cadastradas para aquele projeto e deverá exibir dados da RN2: [RN02.1]Descrição, [RN02.2]Agendamento |
+| Status                                        |                                                                                                                                                                                                 |
+| Descrição do Defeito ou Falha                 |                                                                                                                                                                                                 |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração 
+
+
+| ID                                            | 2                                                                                                                                    |
+|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT002 - Testar Cadastro de Tarefa                                                                                                    |
+| Objetivo                                      | Testar o cadastro de uma tarefa sem o preenchimento do campo obrigatório : Descrição                                                 |
+| Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                         |
+|                                               |                                                                                                                                      |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                       |
+| Nível                                         | Funcional(Sistema)                                                                                                                   |
+| Técnica                                       | Caixa Preta                                                                                                                          |
+| Ambiente                                      | Ambiente de Testes                                                                                                                   |
+| Papéis Responsáveis                           | Testador                                                                                                                             |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                 |
+|                                               | O ator deve estar na página inicial de um projeto                                                                                    |
+| Procedimento                                  | 1. Clicar em Adicionar Tarefa                                                                                                        |
+|                                               | 2. Preencher os campos com seguintes dados: Descrição: Fazer plano de testes, Agendamento: 12-01-2017 e clicar em “Adicionar Tarefa” |
+| Resultado Esperado                            | 1. O sistema abre os dados para preenchimento                                                                                        |
+|                                               | 2. O sistema deverá deverá mostrar a tarefa recém-adicionada na lista de tarefas do projeto.                                         |
+| Status                                        |                                                                                                                                      |
+| Descrição do Defeito ou Falha                 |                                                                                                                                      |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                  |
+
+| ID                                            | 3                                                                                                                                |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT003 - Testar Cadastro de Tarefa                                                                                                |
+| Objetivo                                      | Testar o cadastro de tarefas funciona da maneira especificada                                                                    |
+| Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                     |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                   |
+| Nível                                         | Funcional(Sistema)                                                                                                               |
+| Técnica                                       | Caixa Preta                                                                                                                      |
+| Ambiente                                      | Ambiente de Testes                                                                                                               |
+| Papéis Responsáveis                           | Testador                                                                                                                         |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                             |
+|                                               | O ator deve estar na página inicial de um projeto                                                                                |
+| Procedimento                                  | 1. Clicar em Adicionar Tarefa                                                                                                    |
+|                                               | 2. Preencher os campos com seguintes dados: Descrição: (Deixar em branco), Agendamento: 12-01-2017 e clicar em “Adicionar Tarefa |
+| Resultado Esperado                            | 1. O sistema abre os dados para preenchimento                                                                                    |
+|                                               | 2. O sistema deverá permanecer na tela de criação da tarefa até que o usuário preencha o campo de descrição.                     |
+| Status                                        |                                                                                                                                  |
+| Descrição do Defeito ou Falha                 |                                                                                                                                  |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                              |
+
+| ID                                            | 4                                                                                                                                  |
+|-----------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT004 - Testar Cadastro de Tarefa                                                                                                  |
+| Objetivo                                      | Testar se uma tarefa pode ser cadastrada sem o preenchimento do campo de agendamento                                               |
+| Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                               |
+|                                               | O ator deve estar na página inicial de um projeto                                                                                  |
+| Procedimento                                  | 1. Clicar em Adicionar Tarefa                                                                                                      |
+|                                               | 2. Preencher os campos com seguintes dados: Descrição: Realizar Testes, Agendamento:Deixar em branco e clicar em “Adicionar Tarefa |
+| Resultado Esperado                            | 1. O sistema abre os dados para preenchimento                                                                                      |
+|                                               | 2. O sistema deverá deverá mostrar a tarefa recém-adicionada na lista de tarefas do projeto.                                       |
+| Status                                        |                                                                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                |
+
+| ID                                            | 5                                                                                  |
+|-----------------------------------------------|------------------------------------------------------------------------------------|
+| Descrição                                     | CT004 - Testar o Cancelamento do Cadastro de Tarefa                                |
+| Objetivo                                      | Testar se uma tarefa pode ser cancelada depois de clicar para adicionar uma tarefa |
+| Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                 |
+| Técnica                                       | Caixa Preta                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                 |
+| Papéis Responsáveis                           | Testador                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                               |
+|                                               | O ator deve estar na página inicial de um projeto                                  |
+| Procedimento                                  | 1. Clicar em Adicionar Tarefa                                                      |
+|                                               | 2. Clicar em cancelar                                                              |
+| Resultado Esperado                            | 1. O sistema abre os dados para preenchimento                                      |
+|                                               | 2. O sistema deverá fechar os campos de edição e retornar para a lista de tarefas  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
