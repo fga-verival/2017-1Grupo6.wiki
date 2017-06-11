@@ -226,6 +226,20 @@ No passo (A9.1):
 | [RN2.2]Agendamento    |             |                 | Ver: [RN1.2] |
 | [RN2.3]Prioridade    |             |                 | Ver: [RN1.3] |
 
+### 6.   Mensagens
+  
+**(M01) Mensagem de Exclusão**
+ 
+“Tem certeza que deseja excluir (Nome da Tarefa)”? 
+ 
+ 
+**(M02) Premium**
+ 
+“ Você descobriu o recurso duplicar tarefas! 
+Otimize seu tempo ao criar cópias de suas tarefas. 
+ Duplicar tarefas é um recurso premium!!”  
+
+
 # 3. Estratégia de testes para a funcionalidade escolhida 
 ## 3.1 Níveis de testes
 ## 3.2 Tipos de testes
