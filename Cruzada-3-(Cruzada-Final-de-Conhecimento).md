@@ -658,6 +658,26 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração|            
+        
+        
+|ID               | 20    |
+|-----------------|--------| 
+|Descrição        | CT020 Testar Duplicar Tarefa na conta Premium|
+|Objetivo         | Testar se as tarefas são duplicadas ao ser clicado o botão de duplicar na conta premium       |
+|Requisito        |  Fluxo alternativo -  Duplicar Tarefa      |
+|Foco de Qualidade|   Funcionalidade     |
+|Nível            |  Funcional(Sistema)      |
+|Técnica          | Caixa Preta       |
+| Ambiente        |  Ambiente de Testes      |
+| Papéis Responsáveis | Testador   |
+| Pré-Condições   | <ul> <li>O ator deve estar logado no sistema.</li> <li>O ator deve ter no mínimo uma conta premium. * O ator deve estar na página inicial de um projeto ou do inbox. </li> <li>O ator deve ter criado alguma tarefa.  </li>   </ul>  |
+| Procedimento    |  <ul> <li>(A9.1) O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa e clica em “Duplicar Tarefa”. </li> </ul>   |
+|Resultado Esperado|  <ul><li>(A9.2)  O sistema cria uma nova tarefa com dados iguais a tarefa selecionada e a adiciona a lista do projeto. </li>  </ul>   |
+|Status           |            | 
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado|  Testes e Integração  |
+
+
             
  
 | ID                                            | 28                                                                                                                                                        |
