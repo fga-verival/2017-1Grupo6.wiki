@@ -286,7 +286,7 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 
 **Testes Funcionais -** Este teste tem o objetivo de validar as funcionalidades ou componentes do produto com as especificações dos requisitos funcionais.
 
-**Teste de Compatibilidade  -* Estes testes serão utilizado para garantir a compatibilidade do sistema/aplicação/site construído com vários outros objetos, como outros navegadores, plataformas de hardware, sistemas operacionais etc Este tipo de teste ajudará a descobrir o quão bem um sistema executa em um determinado ambiente. 
+**Teste de Configuração/Compatibilidade  -* Estes testes serão utilizado para garantir a compatibilidade do sistema/aplicação/site construído com vários outros objetos, como outros navegadores, plataformas de hardware, sistemas operacionais etc Este tipo de teste ajudará a descobrir o quão bem um sistema executa em um determinado ambiente. 
 
 
 ## 3.3 Técnicas usadas
@@ -302,13 +302,15 @@ Para um maior controle sobre os testes,um **ambiente de testes** deverá ser cri
 
 ....
 
-As ferramentas do item anterior também deverão estar instaladas.
+As ferramentas descritas no item anterior também deverão estar instaladas.
 
 
+## 3.6 Artefatos
 
-## 3.5 Roteiro de testes 
 
-### 3.5.1 Testes de Sistema/Testes Funcionais
+## 3.7 Roteiro de testes 
+
+### 3.7.1 Testes de Sistema/Testes Funcionais
 
 **Casos de Testes**
 
@@ -622,5 +624,38 @@ As ferramentas do item anterior também deverão estar instaladas.
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração|
 
+| ID                                            | 28                                                                                                                                                        |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | TC028 Testar Compatibilidade da Aplicação com os Sistemas Operacional Windows                                                                             |
+| Objetivo                                      | Testar se a aplicação desenvolvida funciona corretamente nos seguintes sistemas operacionais: Windows                                                     |
+| Requisito                                     | RNF1 - Compatibilidade com sistemas operacionais Windows e Linux                                                                                          |
+| Foco de Qualidade                             | Suportabilidade                                                                                                                                           |
+| Nível                                         | Teste de Configuração/Compatibilidade                                                                                                                     |
+| Técnica                                       | Teste Automatizado utilizando a ferramenta Multi-Browser Viewer                                                                                           |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                        |
+| Papéis Responsáveis                           | Testador                                                                                                                                                  |
+| Pré-Condições                                 | A ferramenta Multi-Browser Viewer deve estar instalada                                                                                                    |
+| Procedimento                                  | O analista cria o caso de teste na ferramenta e configura para que todas as funcionalidades especificados no UC01 seja executada nas seguintes condições: |
+|                                               | Sistema Operacional : Windows                                                                                                                             |
+| Resultado Esperado                            | Todas as funcionalidades do UC01 devem ser executados com Sucesso                                                                                         |
+| Status                                        |                                                                                                                                                           |
+| Descrição do Defeito ou Falha                 |                                                                                                                                                           |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                                       |
 
-|  |  |
+| ID                                            | 29                                                                                                                                                             |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | TC028 Testar Compatibilidade da Aplicação com o Navegador Firefox                                                                                              |
+| Objetivo                                      | Testar se a aplicação desenvolvida funciona corretamente nos seguintes sistemas operacionais: Windows                                                          |
+| Requisito                                     | RNF2 - Compatibilidade com navegadores Firefox e Google Chromer                                                                                                |
+| Foco de Qualidade                             | Suportabilidade                                                                                                                                                |
+| Nível                                         | Teste de Configuração/Compatibilidade                                                                                                                          |
+| Técnica                                       | Teste Automatizado utilizando a ferramenta Multi-Browser Viewer                                                                                                |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                             |
+| Papéis Responsáveis                           | Testador                                                                                                                                                       |
+| Pré-Condições                                 | A ferramenta Multi-Browser Viewer deve estar instalada                                                                                                         |
+| Procedimento                                  | 1. O analista cria o casos de testes na ferramenta e configura para que todas as funcionalidades especificados no UC01 seja executada nas seguintes condições: |
+|                                               | Navegador : Firefox                                                                                                                                            |
+| Resultado Esperado                            | 1. Todas as funcionalidades do UC01 devem ser executados com Sucesso                                                                                           |
+| Status                                        |                                                                                                                                                                |
+| Descrição do Defeito ou Falha                 |                                                                                                                                                                |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                                            |
