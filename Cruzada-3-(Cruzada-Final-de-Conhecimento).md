@@ -432,6 +432,78 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
 
+| ID                                            | 8                                                                                  |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT008 - Testar Edição de Tarefa                               |
+| Objetivo                                      |  
+Testar o cancelamento da edição de uma tarefa
+ |
+| Requisito                                     | 4.2    (A2) Editar Tarefa                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                 |
+| Técnica                                       | Caixa Preta                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                 |
+| Papéis Responsáveis                           | Testador                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                               |
+|                                               | O ator deve estar na página inicial de um projeto com pelo menos uma tarefa cadastrada                                  |
+| Procedimento                                  | 1. Clicar em cima de qualquer tarefa, com o botão esquerdo do mouse                                                      |
+|                                               | 2. Clicar em 'Cancelar'                                                              |
+| Resultado Esperado                            | 1. O sistema abre os dados para edição                                      |
+|                                               | 2. O sistema deverá cancelar a edição e mostrar a tarefa na lista de tarefas do projeto  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 9                                                                                  |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT009 - Testar Edição de Tarefa                               |
+| Objetivo                                      |  
+Testar Exclusão de Tarefa
+ |
+| Requisito                                     | 4.3    (A3) Excluir Tarefa                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                 |
+| Técnica                                       | Caixa Preta                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                 |
+| Papéis Responsáveis                           | Testador                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                               |
+|                                               | O ator deve estar na página inicial de um projeto com pelo menos uma tarefa cadastrada                                  |
+| Procedimento                                  | 1. Clicar em cima de qualquer tarefa, com o botão direito do mouse                                                      |
+|                                               | 2. Clicar em 'Excluir Tarefa' 
+|                                               | 3. Clicar em 'Excluir'                                                              |
+| Resultado Esperado                            | 1. O sistema abre uma barra de opções                                      |
+|                                               | 2. O sistema deverá mostrar uma pop up para confirmar a exclusão  |
+|                                               | 2. O sistema deve excluir a tarefa selecionada e voltar para a lista de tarefas do projeto  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 10                                                                                  |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT010 - Testar Edição de Tarefa                               |
+| Objetivo                                      |  
+Testar Exclusão de Tarefa
+ |
+| Requisito                                     | 4.3    (A3) Excluir Tarefa                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                 |
+| Técnica                                       | Caixa Preta                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                 |
+| Papéis Responsáveis                           | Testador                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                               |
+|                                               | O ator deve estar na página inicial de um projeto com pelo menos uma tarefa cadastrada                                  |
+| Procedimento                                  | 1. Clicar em cima de qualquer tarefa, com o botão direito do mouse                                                      |
+|                                               | 2. Clicar em 'Excluir Tarefa' 
+|                                               | 3. Clicar em 'Cancelar'                                                              |
+| Resultado Esperado                            | 1. O sistema abre uma barra de opções                                      |
+|                                               | 2. O sistema deverá mostrar uma pop up para confirmar a exclusão  |
+|                                               | 2. O sistema deve voltar para a lista de tarefas do projeto mantendo a tarefa selecionada intacta  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+
+
 | ID                                            | 11                                                                                                                                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT011 - Testar Conclusão da Tarefa                                                                                                                                                                    |
