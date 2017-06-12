@@ -393,4 +393,88 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | Resultado Esperado                            | 1. Que a tarefa esteja na lista de tarefas arquivadas.                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração
+
+| ID                                            | 12                                                                                                                                                                                                  |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
+| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
+|                                               |                                                                                                                                                                                                    |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
+|                                               | O ator deve ter criado alguma tarefa.       
+| Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
+|                                               | 2. O ator seleciona uma data.                                                              |
+|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
+| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 12                                                                                                                                                                                                  |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
+| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
+|                                               |                                                                                                                                                                                                    |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
+|                                               | O ator deve ter criado alguma tarefa.       
+| Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
+|                                               | 2. O ator seleciona uma data.                                                              |
+|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
+| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 12                                                                                                                                                                                                  |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
+| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
+|                                               |                                                                                                                                                                                                    |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
+|                                               | O ator deve ter criado alguma tarefa.       
+| Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
+|                                               | 2. O ator seleciona uma data.                                                              |
+|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
+| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 12                                                                                                                                                                                                  |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
+| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
+|                                               |                                                                                                                                                                                                    |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
+|                                               | O ator deve ter criado alguma tarefa.       
+| Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
+|                                               | 2. O ator seleciona uma data.                                                              |
+|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
+| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
