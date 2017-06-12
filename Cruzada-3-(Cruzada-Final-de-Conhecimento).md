@@ -435,9 +435,7 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | ID                                            | 8                                                                                  |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT008 - Testar Edição de Tarefa                               |
-| Objetivo                                      |  
-Testar o cancelamento da edição de uma tarefa
- |
+| Objetivo                                      | Testar o cancelamento da edição de uma tarefa|
 | Requisito                                     | 4.2    (A2) Editar Tarefa                                                       |
 | Foco de Qualidade                             | Funcionalidade                                                                     |
 | Nível                                         | Funcional(Sistema)                                                                 |
