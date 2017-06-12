@@ -455,9 +455,7 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | ID                                            | 9                                                                                  |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT009 - Testar Edição de Tarefa                               |
-| Objetivo                                      |  
-Testar Exclusão de Tarefa
- |
+| Objetivo                                      |  Testar Exclusão de Tarefa|
 | Requisito                                     | 4.3    (A3) Excluir Tarefa                                                       |
 | Foco de Qualidade                             | Funcionalidade                                                                     |
 | Nível                                         | Funcional(Sistema)                                                                 |
@@ -479,9 +477,7 @@ Testar Exclusão de Tarefa
 | ID                                            | 10                                                                                  |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT010 - Testar Edição de Tarefa                               |
-| Objetivo                                      |  
-Testar Exclusão de Tarefa
- |
+| Objetivo                                      |  Testar Exclusão de Tarefa|
 | Requisito                                     | 4.3    (A3) Excluir Tarefa                                                       |
 | Foco de Qualidade                             | Funcionalidade                                                                     |
 | Nível                                         | Funcional(Sistema)                                                                 |
