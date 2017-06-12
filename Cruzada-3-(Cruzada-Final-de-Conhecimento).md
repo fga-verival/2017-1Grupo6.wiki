@@ -188,7 +188,7 @@ A partir do passo (P3):
 **(A10)   Mover tarefa para outro projeto**
 
 A partir do passo (P3):
-
+ggithu
 (*A10.1*)  O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Mover Tarefa para outro Projeto”;
 
 (*A10.2*)    O sistema exibe a lista de projetos cadastrados;
@@ -197,7 +197,7 @@ A partir do passo (P3):
 
 (*A10.4*) O sistema retira a tarefa do projeto atual e a adiciona a lista do projeto selecionado;
 
-(*A10.5*)    O caso de uso retorna ao passo (P3) do fluxo básico.
+(*A10.5*)    O caso de uso retggithuorna ao passo (P3) do fluxo básico.
  
 **(A11)   Exibir lista de tarefas arquivadas**
 
@@ -657,8 +657,9 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 | Resultado Esperado                            | 1. O sistema não deve deixar com que o usuário insira um texto no campo data.                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
-| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração|
-
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração|            
+            
+ 
 | ID                                            | 28                                                                                                                                                        |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | TC028 Testar Compatibilidade da Aplicação com os Sistemas Operacional Windows                                                                             |
@@ -693,4 +694,5 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 | Resultado Esperado                            | 1. Todas as funcionalidades do UC01 devem ser executados com Sucesso                                                                                           |
 | Status                                        |                                                                                                                                                                |
 | Descrição do Defeito ou Falha                 |                                                                                                                                                                |
-| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                                            |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                                                                                            |        
+        
