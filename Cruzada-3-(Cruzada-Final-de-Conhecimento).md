@@ -416,10 +416,10 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
 
-| ID                                            | 12                                                                                                                                                                                                  |
+| ID                                            | 13                                                                                                                                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
-| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Descrição                                     | CT013 - Agendar tarefa com data formato comum (dd/mm/aaaa)                                                                                                                                                                     |
+| Objetivo                                      | Agendar uma tarefa com o formato comum de datas brasileiro.                                                                                                                         |
 | Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
 |                                               |                                                                                                                                                                                                    |
 | Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
@@ -431,16 +431,15 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 |                                               | O ator deve ter criado alguma tarefa.       
 | Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
 |                                               | 2. O ator seleciona uma data.                                                              |
-|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
-| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+| Resultado Esperado                            | 1. A data no formato dd/mm/aaaa                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
 
-| ID                                            | 12                                                                                                                                                                                                  |
+| ID                                            | 14                                                                                                                                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
-| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Descrição                                     | CT014 - Agendar tarefa com data no formato texto (Exemplo: dado de entrada = amanhã)                                                                                                                                                                     |
+| Objetivo                                      | Agendar uma tarefa para o dia seguinte                                                                                                                         |
 | Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
 |                                               |                                                                                                                                                                                                    |
 | Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
@@ -451,17 +450,16 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
 |                                               | O ator deve ter criado alguma tarefa.       
 | Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
-|                                               | 2. O ator seleciona uma data.                                                              |
-|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
-| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+|                                               | 2. O sistema deve sugerir uma data para o ator, no caso a data será a do dia seguinte.                                                              |
+| Resultado Esperado                            | 1. Que a tarefa seja movida para as tarefas do dia seguinte.                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
 
-| ID                                            | 12                                                                                                                                                                                                  |
+| ID                                            | 15                                                                                                                                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | CT012 - Adiar Tarefa (Verificar se o sistema exibe o tempo restante para conclusão corretamente)                                                                                                                                                                    |
-| Objetivo                                      | Testar se é possível adiar a tarefa para o dia seguinte                                                                                                                         |
+| Descrição                                     | CT015 - Agendar tarefa em uma data de formato não existente(Por exemplo:casa)                                                                                                                                                                    |
+| Objetivo                                      | Colocar um texto no campo de data.                                                                                                                         |
 | Requisito                                     |  (A6) - Agendar Tarefa                                                                                                                                                                |
 |                                               |                                                                                                                                                                                                    |
 | Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
@@ -472,9 +470,8 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
 |                                               | O ator deve ter criado alguma tarefa.       
 | Procedimento                                  | 1. O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Agendar Tarefa”.                                                     |
-|                                               | 2. O ator seleciona uma data.                                                              |
-|                                               | 3. O sistema altera a data de conclusão da tarefa e calcula o tempo restante para a conclusão da mesma.
-| Resultado Esperado                            | 1. Que a data de conclusão da tarefa seja alterada.                                      |
+|                                               | 2. O ator tentar escrever algum texto no campo data.                                                              |
+| Resultado Esperado                            | 1. O sistema não deve deixar com que o usuário insira um texto no campo data.                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
