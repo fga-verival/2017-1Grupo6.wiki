@@ -286,7 +286,7 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 
 **Testes Funcionais -** Este teste tem o objetivo de validar as funcionalidades ou componentes do produto com as especificações dos requisitos funcionais.
 
-**Teste de Configuração/Compatibilidade  -* Estes testes serão utilizado para garantir a compatibilidade do sistema/aplicação/site construído com vários outros objetos, como outros navegadores, plataformas de hardware, sistemas operacionais etc Este tipo de teste ajudará a descobrir o quão bem um sistema executa em um determinado ambiente. 
+**Teste de Configuração/Compatibilidade** Estes testes serão utilizado para garantir a compatibilidade do sistema/aplicação/site construído com vários outros objetos, como outros navegadores, plataformas de hardware, sistemas operacionais etc Este tipo de teste ajudará a descobrir o quão bem um sistema executa em um determinado ambiente. 
 
 
 ## 3.3 Técnicas usadas
@@ -801,7 +801,7 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 | Requisito                                     | RNF1 - Compatibilidade com sistemas operacionais Windows e Linux                                                                                          |
 | Foco de Qualidade                             | Suportabilidade                                                                                                                                           |
 | Nível                                         | Teste de Configuração/Compatibilidade                                                                                                                     |
-| Técnica                                       | Teste Automatizado utilizando a ferramenta Multi-Browser Viewer                                                                                           |
+| Técnica                                       | Caixa Preta - Teste Automatizado utilizando a ferramenta Multi-Browser Viewer                                                                                           |
 | Ambiente                                      | Ambiente de Testes                                                                                                                                        |
 | Papéis Responsáveis                           | Testador                                                                                                                                                  |
 | Pré-Condições                                 | A ferramenta Multi-Browser Viewer deve estar instalada                                                                                                    |
@@ -819,7 +819,7 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 | Requisito                                     | RNF2 - Compatibilidade com navegadores Firefox e Google Chromer                                                                                                |
 | Foco de Qualidade                             | Suportabilidade                                                                                                                                                |
 | Nível                                         | Teste de Configuração/Compatibilidade                                                                                                                          |
-| Técnica                                       | Teste Automatizado utilizando a ferramenta Multi-Browser Viewer                                                                                                |
+| Técnica                                       | Caixa Preta - Teste Automatizado utilizando a ferramenta Multi-Browser Viewer                                                                                                |
 | Ambiente                                      | Ambiente de Testes                                                                                                                                             |
 | Papéis Responsáveis                           | Testador                                                                                                                                                       |
 | Pré-Condições                                 | A ferramenta Multi-Browser Viewer deve estar instalada                                                                                                         |
