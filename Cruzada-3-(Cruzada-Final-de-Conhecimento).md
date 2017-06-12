@@ -305,7 +305,21 @@ Para um maior controle sobre os testes,um **ambiente de testes** deverá ser cri
 As ferramentas descritas no item anterior também deverão estar instaladas.
 
 
-## 3.6 Artefatos
+## 3.6 Produtos Gerados
+
+**Roteiro de Testes:** Artefato gerado tomando como base a especificação de caso de uso, regras de negócio e documento de mensagens. Cada caso de uso terá um roteiro de testes associado.
+
+**Planilha de Resultado de Teste:** Artefato gerado durante a execução dos ciclos de teste.Este artefato é produzido um para cada roteiro de testes.
+
+**Relatório de Indicadores:** Ao fim da execução dos testes funcionais um relatório também deverá ser criado pelo Analista de Testes com os seguintes indicadores:
+ 
+* Número Total de Requisitos do Caso de Uso Testado:
+* Número Total de Testes Executados
+* Número de Requisitos Testados
+* Número de Testes Com Sucesso 
+* Número de Testes Com Falhas
+* Número de Testes com Impossibilidade de Execução
+
 
 
 ## 3.7 Roteiro de testes 
