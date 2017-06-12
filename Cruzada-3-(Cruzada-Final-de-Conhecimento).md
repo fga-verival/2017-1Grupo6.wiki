@@ -675,7 +675,122 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 |Resultado Esperado|  <ul><li>(A9.2)  O sistema cria uma nova tarefa com dados iguais a tarefa selecionada e a adiciona a lista do projeto. </li>  </ul>   |
 |Status           |            | 
 |Descrição do Defeito ou Falha|     |
-|Ponto no Ciclo de Vida que deve ser executado|  Testes e Integração  |
+|Ponto no Ciclo de Vida que deve ser executado|  Testes e Integração  |        
+        
+
+|ID               |  021 |
+|-----------------|--------| 
+|Descrição        | TC021 Duplicar tarefa com conta comum  |
+|Objetivo         | Mostrar um aviso que apenas contas premium podem duplicar e não permitir que a tarefa seja duplicada      |
+|Requisito        | Fluxo alternativo -  Duplicar Tarefa     |
+|Foco de Qualidade| Funcionalidade e Segurança(integridade)     |
+|Nível            |  Funcional(Sistema)    |
+|Técnica          |   Caixa Preta   |
+| Ambiente        |  Ambiente de Testes    |
+| Papéis Responsáveis | Testador |
+| Pré-Condições   | <ul> <li>O ator deve estar logado no sistema com uma conta comum. </li> <li>O ator deve estar na página inicial de um projeto ou do inbox. </li> <li> O ator deve ter criado alguma tarefa. </li> </ul>|
+| Procedimento    | <ul> <li>(A9.1) O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa e clica em “Duplicar Tarefa”.(E2)</li> </ul>|
+|Resultado Esperado| <ul> <li> Que o sistema mostre uma mensagem de erro como botão de confirmar </li> <li> Que o sistema retorne ao P3 do fluxo principal. </li> </ul>|
+|Status           |    |
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado| Testes e Integração |
+
+
+
+|ID               |  022   |
+|-----------------|--------| 
+|Descrição        |  TC022 Testar Mover tarefa para outro projeto      |
+|Objetivo         |  A tarefa deve ser movida para projeto selecionado e não existir mais no projeto antigo.      |
+|Requisito        |   A10 Mover tarefa para outro projeto     |
+|Foco de Qualidade|  Funcionalidade      |
+|Nível            | Funcionalidade (Sistema)       |
+|Técnica          | Caixa Preta       |
+| Ambiente        |   Ambiente de Testes      |
+| Papéis Responsáveis |  Testador   |
+| Pré-Condições   | <ul> <li> O ator deve estar logado no sistema.</li> <li> O ator deve estar na página inicial de um projeto ou do inbox. </li> <li> O ator deve ter criado alguma tarefa. </li> </ul> |
+| Procedimento    | <ul> <li>(A10.1)  O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Mover Tarefa para outro Projeto”; </li> <li> (A10.2)    O sistema exibe a lista de projetos cadastrados; (A10.3)    O ator seleciona o projeto para onde deseja mover a atividade; </li>|</ul>
+|Resultado Esperado| <ul> <li>(A10.4) O sistema retira a tarefa do projeto atual e a adiciona a lista do projeto selecionado </li> <li>(A10.5)    O caso de uso retorna ao passo (P3) do fluxo básico. </li>  </ul>    |
+|Status           |        |
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado| Testes e Integração |
+
+
+|ID               |   023     |
+|-----------------|--------| 
+|Descrição        |   TC023 Mover tarefa para um projeto não existente     |
+|Objetivo         |  Comprovar que a lista de projetos para mover tarefa não lista projeto não existente      |
+|Requisito        |  A10 Mover tarefa para outro projeto      |
+|Foco de Qualidade|  Funcionalidade
+Segurança (integridade) |
+|Nível            | Funcional(Sistema)       |
+|Técnica          | Caixa Preta       |
+| Ambiente        |   Ambiente de Testes     |
+| Papéis Responsáveis | Testador   |
+| Pré-Condições   |  <ul> <li>O ator deve estar logado no sistema. </li> <li> O ator deve estar na página inicial de um projeto ou do inbox. </li> <li> O ator deve ter criado alguma tarefa. </li> </ul> | 
+| Procedimento    | <ul> <li>(A10.1)  O ator seleciona um registro da lista de tarefas e aciona a opção do menu da tarefa de “Mover Tarefa para outro Projeto”; </li>  </ul>   |
+|Resultado Esperado| <ul>  <li> (A10.2)    O sistema exibe a lista apenas de projetos cadastrados. </li> </ul>      |
+|Status           |        |
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado| Testes e Integração  |
+
+
+
+|ID               |   024  |
+|-----------------|--------| 
+|Descrição        |  TC024 Testar Adicionar Lembrete na conta premium por data e hora      |
+|Objetivo         |  Adicionar um lembrete inserindo data e hora corretamente que seja visível na atividade      |
+|Requisito        | Adicionar lembrete nas atividades com conta premium       |
+|Foco de Qualidade|  Funcionalidade      |
+|Nível            | Funcional(Sistema)       |
+|Técnica          |  Caixa Preta      |
+| Ambiente        | Ambiente de Testes       |
+| Papéis Responsáveis | Testador   |
+| Pré-Condições   | <ul> <li>O ator deve estar logado no sistema com conta premium. </li> <li> O ator deve estar na página inicial de um projeto. </li> <li> O ator deve ter criado alguma tarefa.  </li> </ul>| 
+| Procedimento    | <ul> <li> O ator clica na opção de menu da atividade e seleciona Lembrete </li> <li>O sistema abre uma janela mostrando os lembretes cadastrados e o campo para criar um novo </li> <li> Em caso de estar selecionado a opção de localização o ator seleciona a opção de data e hora. </li> <li> O ator digita os dados no formato (dd/mm/aaaa) ou o horário no formato (hh pm/am). </li> <li>O ator clica em adicionar Lembrete. </li> </ul> |
+|Resultado Esperado|  <ul> <li>O Lembrete seja adicionado </li> <li> O caso de uso retorna ao passo (P3) do fluxo básico. </li> <li> O ícone de um relógio é visto no final da linha da atividade. </li> </ul> |
+|Status           |        |
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado| Testes e integração |
+        
+
+|ID               |  025   | 
+|-----------------|--------| 
+|Descrição        |   TC025 Testar Adicionar Lembrete na conta premium por localização     |
+|Objetivo         |  Adicionar um lembrete inserindo a localização e que seja visível na atividade.      |
+|Requisito        |  Adicionar lembrete nas atividades com conta premium      |
+|Foco de Qualidade|  Funcionalidade      |
+|Nível            | Funcional(Sistema)       |
+|Técnica          |  Caixa Preta      |
+| Ambiente        |  Ambiente de Testes      |
+| Papéis Responsáveis | Testador   |
+| Pré-Condições   | <ul> <li> O ator deve estar logado no sistema com conta premium.  </li> <li> O ator deve estar na página inicial de um projeto. </li> <li> O ator deve ter criado alguma tarefa. </li> </ul> | 
+| Procedimento    |  <ul> <li> O ator clica na opção de menu da atividade e seleciona Lembrete </li> <li> O sistema abre uma janela mostrando os lembretes cadastrados e o campo para criar um novo </li> <li> Em caso de estar selecionado a opção de data e hora o ator seleciona a opção de localização. </li> <li> O ator digita qualquer coisa e possíveis localizações aparecer de acordo com as letras digitadas. </li>  <li> O ator clica em adicionar Lembrete. </li> </ul> |
+|Resultado Esperado|  <ul>  <li>O Lembrete será adicionado </li> <li> O caso de uso retorna ao passo (P3) do fluxo básico. </li> <li> O ícone de um relógio é visto no final da linha da atividade. </li> </ul>|
+|Status           |        |
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado| Testes e integração |
+
+
+
+
+|ID               |  026      |
+|-----------------|--------| 
+|Descrição        |  TC026 Testar Adicionar Lembrete em conta comum.      |
+|Objetivo         |  Mostrar mensagem de erro indicando que apenas contas premium podem adicionar lembrete.      |
+|Requisito        | Não adicionar atividade com conta comum       |
+|Foco de Qualidade|   Funcionalidade, Segurança (integridade) |
+|Nível            |  Funcional (Sistema)      |
+|Técnica          | Caixa Preta       |
+| Ambiente        |  Ambiente de Testes      |
+| Papéis Responsáveis | Testador    |
+| Pré-Condições   | <ul> <li>O ator deve estar logado no sistema.  </li> <li> O ator deve estar na página inicial de um projeto. </li> <li> O ator deve ter criado alguma tarefa. </li> </ul>  | 
+| Procedimento    |  <ul> <li> O ator clica na opção de menu da atividade e seleciona Lembrete </li>    </ul>  |
+|Resultado Esperado| <ul> <li> ( E2) Funcionalidade “Premium”  </li> </ul>    |
+|Status           |        |
+|Descrição do Defeito ou Falha|     |
+|Ponto no Ciclo de Vida que deve ser executado| Testes e integração |
+        
+
 
 
             
