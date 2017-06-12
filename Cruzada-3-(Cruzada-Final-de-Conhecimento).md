@@ -657,7 +657,75 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 | Resultado Esperado                            | 1. O sistema não deve deixar com que o usuário insira um texto no campo data.                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
-| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração|            
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração|     
+
+|   ID   |  16   |
+| ------ | ------|
+| Descrição |  CT016 - Testar Agenda de Tarefa (Próximo Mês) |
+| Objetivo | Testar se a tarefa é agendada para o próximo mês quando solicitada.  |
+| Requisito | Fluxo Alternativo - Agendar Tarefa   |
+| Foco de Qualidade | Funcionalidade  |
+| Nível | Funcional(Sistema) |
+| Técnica |Caixa Preta |
+| Ambiente|Ambiente de Testes |
+| Papéis Responsáveis|Testador  |
+| Pré-Condições| <ul> <li>O ator deve estar logado no sistema. </li> <li>O ator deve ter algum projeto criado.</li> </ul> |
+| Procedimentos|<ul> Clicar em um projeto existente; <li>Clicar em adicionar tarefa;</li> <li>Clicar no campo “agendar”;</li> <li>Clicar na figura que contém a lua;</li> <li>Clicar no campo de texto para adicionar uma descrição; </li> <li>Clicar no botão “adicionar tarefa”</li> </ul>  |
+| Resultado Esperado| <ul> <li>Tarefa criada sendo mostrada juntamente com as outras e com a data agendada para um mês a partir da data atual.</li> </ul> |
+| Status| |
+| Descrição do Defeito ou Falha| |
+| Ponto no Ciclo de Vida que deve ser executado| Testes e Integração |
+
+|   ID   |  17  |
+| ------ | ------|
+| Descrição | CT017 - Testar Adição de Prioridades   |
+| Objetivo | Testar se a lista de tarefas é exibida ao usuário da maneira especificada   |
+| Requisito |  Fluxo Alternativo - Adicionar Prioridade|
+| Foco de Qualidade | Funcionalidade  |
+| Nível | Funcional(Sistema) |
+| Técnica |Caixa Preta |
+| Ambiente|Ambiente de Testes |
+| Papéis Responsáveis|Testador  |
+| Pré-Condições| <ul> <li>O ator deve estar logado no sistema. </li> <li>O ator deve ter algum projeto criado.</li> <li>O ator deve ter alguma tarefa criada.</li> </ul> |
+| Procedimentos| <ul> <li>Clicar no símbolo de “reticências” de uma tarefa criada;CT018 - Testar Alteração de Prioridades</li> <li>No campo “prioridade” escolher uma bandeira das quatro disponíveis</li>  </ul> |
+| Resultado Esperado| <ul> <li>O sistema deverá abrir a página do projeto selecionado, que deverá listar todas as tarefas cadastradas para aquele projeto além de ter modificado o “radio button” associado para aquela prioridade definida.</li>  </ul> |
+| Status| |
+| Descrição do Defeito ou Falha| |
+| Ponto no Ciclo de Vida que deve ser executado|Testes e Integração  |
+
+|   ID   |  18  |
+| ------ | ------|
+| Descrição | CT018 - Testar Alteração de Prioridades   |
+| Objetivo |  Testar se as prioridades são alteradas quando solicitado |
+| Requisito | Fluxo Alternativo - Adicionar Prioridade    |
+| Foco de Qualidade | Funcionalidade  |
+| Nível | Funcional(Sistema) |
+| Técnica |Caixa Preta |
+| Ambiente|Ambiente de Testes |
+| Papéis Responsáveis|Testador  |
+| Pré-Condições|  <ul> <li>O ator deve estar logado no sistema. </li>  <li>O ator deve ter algum projeto criado.</li>  <li>O ator deve ter alguma tarefa criada com alguma prioridade definida.</li> </ul> |
+| Procedimentos| <ul> <li>Clicar em uma atividade existente que já contém uma prioridade definida;</li> <li>No campo “prioridade” mudar de prioridade.</li> </ul> |
+| Resultado Esperado| <ul> <li>O sistema deverá abrir a página do projeto selecionado, que deverá listar todas as tarefas cadastradas para aquele projeto e deverá atualizar a prioridade da tarefa modificada.</li> </ul> |
+| Status| |
+| Descrição do Defeito ou Falha| |
+| Ponto no Ciclo de Vida que deve ser executado|Testes e Integração  |
+
+|   ID   |  19   |
+| ------ | ------|
+| Descrição | CT019 - Testar Arquivo de Tarefas   |
+| Objetivo |Testar se as tarefas são arquivadas quando selecionadas   |
+| Requisito |  Fluxo Alternativo - Arquivar Tarefa   |
+| Foco de Qualidade | Funcionalidade  |
+| Nível | Funcional(Sistema) |
+| Técnica |Caixa Preta |
+| Ambiente|Ambiente de Testes |
+| Papéis Responsáveis|Testador  |
+| Pré-Condições| <ul> <li>O ator deve estar logado no sistema. </li> <li>O ator deve ter algum projeto criado.</li> <li>O ator deve ter alguma tarefa criada.</li> </ul> |
+| Procedimentos|  <ul> <li>Clica no ícone de “reticências”  de uma tarefa criada;</li> <li>Selecionar a opção “arquivar tarefa”</li></ul>|
+| Resultado Esperado|  <ul> <li>O sistema deverá abrir a página do projeto selecionado, que deverá listar todas as tarefas cadastradas para aquele projeto e deverá mostrar uma mensagem no fim da página, com os dizeres “X itens completados.”, onde “X” significa o número de tarefas arquivadas. </li> </ul> |
+| Status| |
+| Descrição do Defeito ou Falha| |
+| Ponto no Ciclo de Vida que deve ser executado|Testes e Integração  |       
         
         
 |ID               | 20    |
