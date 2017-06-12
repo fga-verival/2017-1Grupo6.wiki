@@ -1,5 +1,5 @@
 # 1. Objetivo: 
-Testar uma funcionalidade de um software escolhido pelo grupo, descrevendo:
+Testar a funcionalidade de Manter Tarefa do Todoist, descrevendo:
 * O requisito da funcionalidade a ser testada
 * Quais os focos de qualidade que são importantes de serem testados na funcionalidade
 * A estratégia de testes adotada pelo grupo com os níveis, objetivos, técnicas e ambientes de testes a serem usados, além de como será feito o acompanhamento dos testes a serem executados.
@@ -9,7 +9,7 @@ Testar uma funcionalidade de um software escolhido pelo grupo, descrevendo:
 
 ![Imgur](http://i.imgur.com/uz1Ofot.png)
 
-**Todoist** ([https://ptbr.todoist.com/](https://ptbr.todoist.com/)) é um gerenciador de tarefas e projetos,   disponível em mais de 10 plataformas, com modo online e offline.
+**Todoist** ([https://ptbr.todoist.com/](https://ptbr.todoist.com/)) é um gerenciador de tarefas e projetos,   disponível em mais de diversas plataformas, com modo online e offline.
 
 ## 2.1 Área de negócios tratada pelo software
 
@@ -32,6 +32,10 @@ A funcionalidade escolhida foi a de manter tarefa (**task**), incluindo o planej
 * Editar uma tarefa;
 * Adicionar data de conclusão da tarefa;
 * Deletar tarefa.
+* Definir Prioridade da Tarefa
+* Arquivar Tarefa
+* Duplicar Tarefa
+* Transferir tarefa para outro projeto
 
 ## 2.4.1 Especificação do Caso de Uso da funcionalidade escolhida 
 
@@ -244,7 +248,20 @@ No passo (A9.1):
 | [RN2.2]Agendamento    |             |                 | Ver: [RN1.2] |
 | [RN2.3]Prioridade     |             |                 | Ver: [RN1.3] |
 
-### 6.   Mensagens
+### 6. Requisitos Não-Funcionais
+
+**RNF1 - Compatibilidade: Compatibilidade com sistemas operacionais Windows e Linux**
+Categoria: Compatibilidade 
+
+A aplicação deverá rodar nos sistemas operacionais Windows e Linux. O comportamento deve ser o mesmo, tanto no que se refere às funcionalidades quanto à instalação.
+
+**RNF2 - Compatibilidade: Compatibilidade com os navegadores Google Chrome e Firefox**
+Categoria: Compatibilidade 
+
+A aplicação deverá funcionar nos navegadores Google Chrome e Firefox. A interface com usuário e o comportamento deve ser o mesmo.
+
+
+### 7.   Mensagens
   
 **(M01) Mensagem de Exclusão**
  
@@ -269,19 +286,20 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 
 **Testes Funcionais -** Este teste tem o objetivo de validar as funcionalidades ou componentes do produto com as especificações dos requisitos funcionais.
 
-**Integridade de dados -** Neste são realizados testes para verificar se o produto ou componentes do software possuem tolerâncias a falhas.
+**Teste de Compatibilidade  -* Estes testes serão utilizado para garantir a compatibilidade do sistema/aplicação/site construído com vários outros objetos, como outros navegadores, plataformas de hardware, sistemas operacionais etc Este tipo de teste ajudará a descobrir o quão bem um sistema executa em um determinado ambiente. 
 
-**Teste de Performance  -** É o tipo de teste realizado para verificar o tempo de resposta de uma aplicação, determinando assim sua estabilidade e confiança. Também possui o objetivo de coletar informações do hardware necessário para rodar a aplicação com 100% de eficácia. 
-
-**Teste de Estrutura -** É o tipo de teste que visa avaliar se o produto está adequado de acordo com a sua modelagem no design que foi planejado. Devem ser testados se os botões e links estão todos conectados, garantindo que não haja rota ou funcionalidade que não esteja sendo sendo chamada e garantindo que a ação realizada seja a correta.
 
 ## 3.3 Técnicas usadas
 
 **Testes de Caixa Preta:** são utilizados para componentes integrados, onde não se leva em consideração o caminho que é realizado para chegar ao resultado de saída. Valida se o software atende aos requisitos externos que foram definidos. São planejadas algumas entradas válidas e inválidas e comparadas com a saída que seria esperada por cada caso de entrada, sendo uma entrada válida ou inválida.
 
-## 3.4 Ambientes de testes a serem estabelecidos
+## 3.4 Ferramentas
 
-Para um maior controle sobre os testes, devem ser elaborados ambientes que permitam um maior controle sobre os dados gerados e os envolvidos nestes testes consigam uma melhor análise sobre os mesmos.
+Para um maior controle sobre os testes, os computadores deverão possuir os seguintes recursos computacionais: 
+
+## 3.5 Ambientes de testes a serem estabelecidos
+Para um maior controle sobre os testes, os computadores deverão possuir os seguintes recursos computacionais: 
+
 
 ## 3.5 Roteiro de testes 
 
