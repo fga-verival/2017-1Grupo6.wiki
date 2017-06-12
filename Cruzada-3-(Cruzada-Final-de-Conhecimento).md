@@ -242,13 +242,32 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 
 # 3. Estratégia de testes para a funcionalidade escolhida 
 ## 3.1 Níveis de testes
-## 3.2 Tipos de testes
-## 3.3 Técnicas usadas
-## 3.4 Ferramentas usadas
-## 3.5 Ambientes de testes a serem estabelecidos
-## 3.6 Roteiro de testes 
 
-### 3.6.1 Testes de Sistema/Testes Funcionais
+**Teste de Sistema - ** Envolve uma série de diferentes testes, cujo propósito primordial é por completamente à prova o sistema baseado em computador. Este testes tem o objetivo de verificar se todos os casos de testes, como funcionais e aceitação foram cumpridos. Este teste envolve tanto o software criado, quanto o irá hospedar este software.
+
+**Teste de Aceitação - ** É o tipo de teste realizado antes da disponibilização do produto ao cliente. Os testes de aceitação possuem o dever de testar se o sistema está de acordo com o que foi debatido anteriormente na elaboração dos requisitos de cada funcionalidade.
+
+## 3.2 Tipos de testes
+
+**Testes Funcionais - ** Este teste tem o objetivo de validar as funcionalidades ou componentes do produto com as especificações dos requisitos funcionais.
+
+**Integridade de dados - ** Neste são realizados testes para verificar se o produto ou componentes do software possuem tolerâncias a falhas.
+
+**Teste de Performance  - ** É o tipo de teste realizado para verificar o tempo de resposta de uma aplicação, determinando assim sua estabilidade e confiança. Também possui o objetivo de coletar informações do hardware necessário para rodar a aplicação com 100% de eficácia. 
+
+**Teste de Estrutura - ** É o tipo de teste que visa avaliar se o produto está adequado de acordo com a sua modelagem no design que foi planejado. Devem ser testados se os botões e links estão todos conectados, garantindo que não haja rota ou funcionalidade que não esteja sendo sendo chamada e garantindo que a ação realizada seja a correta.
+
+## 3.3 Técnicas usadas
+
+**Testes de Caixa Preta: ** são utilizados para componentes integrados, onde não se leva em consideração o caminho que é realizado para chegar ao resultado de saída. Valida se o software atende aos requisitos externos que foram definidos. São planejadas algumas entradas válidas e inválidas e comparadas com a saída que seria esperada por cada caso de entrada, sendo uma entrada válida ou inválida.
+
+## 3.4 Ambientes de testes a serem estabelecidos
+
+Para um maior controle sobre os testes, devem ser elaborados ambientes que permitam um maior controle sobre os dados gerados e os envolvidos nestes testes consigam uma melhor análise sobre os mesmos.
+
+## 3.5 Roteiro de testes 
+
+### 3.5.1 Testes de Sistema/Testes Funcionais
 
 **Casos de Testes**
 
