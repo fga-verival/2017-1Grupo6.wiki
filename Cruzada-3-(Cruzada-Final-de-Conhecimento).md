@@ -306,17 +306,17 @@ Para um maior controle sobre os testes, os computadores deverão possuir os segu
 ## 3.5 Ambientes de testes a serem estabelecidos
 Para um maior controle sobre os testes,um **ambiente de testes** deverá ser criado com os seguintes recursos computacionais:
 
-| TE01  |
+| TE01  ||
 |-----|----|
 | Software|  Versão|    
 | MAC OS X Sierra|  10.12.5 |                                                                                                                                                                           |
 
-| TE02  |
+| TE02  ||
 |-----|----|
 | Software|  Versão|    
 | Windows|  NT 10.0 |                                                                                                                                                                           |
 
-| TE03  |
+| TE03  ||
 |-----|----|
 | Software|  Versão|    
 | Ubuntu|  18.04 LTS |                                                                                                                                                                           |
