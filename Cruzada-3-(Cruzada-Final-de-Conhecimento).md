@@ -251,7 +251,7 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 
 **Testes Funcionais -** Este teste tem o objetivo de validar as funcionalidades ou componentes do produto com as especificações dos requisitos funcionais.
 
-**Integridade de dados - ** Neste são realizados testes para verificar se o produto ou componentes do software possuem tolerâncias a falhas.
+**Integridade de dados -** Neste são realizados testes para verificar se o produto ou componentes do software possuem tolerâncias a falhas.
 
 **Teste de Performance  -** É o tipo de teste realizado para verificar o tempo de resposta de uma aplicação, determinando assim sua estabilidade e confiança. Também possui o objetivo de coletar informações do hardware necessário para rodar a aplicação com 100% de eficácia. 
 
@@ -357,7 +357,7 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 
 | ID                                            | 5                                                                                  |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | CT004 - Testar o Cancelamento do Cadastro de Tarefa                                |
+| Descrição                                     | CT005 - Testar o Cancelamento do Cadastro de Tarefa                                |
 | Objetivo                                      | Testar se uma tarefa pode ser cancelada depois de clicar para adicionar uma tarefa |
 | Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                       |
 | Foco de Qualidade                             | Funcionalidade                                                                     |
@@ -371,6 +371,26 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 |                                               | 2. Clicar em cancelar                                                              |
 | Resultado Esperado                            | 1. O sistema abre os dados para preenchimento                                      |
 |                                               | 2. O sistema deverá fechar os campos de edição e retornar para a lista de tarefas  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 11                                                                                                                                                                                                  |
+|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT011 - Testar Conclusão da Tarefa                                                                                                                                                                    |
+| Objetivo                                      | Testar a conclusão de uma tarefa                                                                                                                          |
+| Requisito                                     |  (A4) Concluir Tarefa                                                                                                                                                                |
+|                                               |                                                                                                                                                                                                    |
+| Foco de Qualidade                             | Funcionalidade                                                                                                                                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                                                                                                                                 |
+| Técnica                                       | Caixa Preta                                                                                                                                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                                                                                                                                 |
+| Papéis Responsáveis                           | Testador                                                                                                                                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                                                                                                                                               |
+|                                               | O ator deve ter criado alguma tarefa.       
+| Procedimento                                  | 1. O autor seleciona um registro da lista de tarefas e clica na combo ao lado esquerdo da descrição da tarefa.                                                      |
+|                                               | 2. O sistema altera o status da tarefa para concluida e retira a tarefa da lista do projeto e a adiciona a lista de tarefas arquivadas.                                                              |
+| Resultado Esperado                            | 1. Que a tarefa esteja na lista de tarefas arquivadas.                                      |
 | Status                                        |                                                                                    |
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
