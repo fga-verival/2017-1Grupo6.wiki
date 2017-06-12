@@ -392,6 +392,46 @@ Para um maior controle sobre os testes, devem ser elaborados ambientes que permi
 | Descrição do Defeito ou Falha                 |                                                                                    |
 | Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
 
+| ID                                            | 6                                                                                  |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT006 - Testar o cadastro de tarefa                               |
+| Objetivo                                      | Testar o cadastro de uma tarefa com o campo de agendamento preenchido com uma data passada |
+| Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                 |
+| Técnica                                       | Caixa Preta                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                 |
+| Papéis Responsáveis                           | Testador                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                               |
+|                                               | O ator deve estar na página inicial de um projeto                                  |
+| Procedimento                                  | 1. Clicar em Adicionar Tarefa                                                      |
+|                                               | 2. Preencher os campos com seguintes dados: Descrição: Teste Data, Agendamento: um dia atrás e clicar em “Adicionar Tarefa”                                                              |
+| Resultado Esperado                            | 1. O sistema abre os dados para preenchimento                                      |
+|                                               | 2. O sistema deverá deverá mostrar a tarefa recém-adicionada na lista de tarefas do projeto com a label 'Ontem'  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
+| ID                                            | 7                                                                                  |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição                                     | CT007 - Testar Edição de Tarefa                               |
+| Objetivo                                      | Testar a edição da descriçāo de  uma tarefa |
+| Requisito                                     | 4.2    (A2) Editar Tarefa                                                       |
+| Foco de Qualidade                             | Funcionalidade                                                                     |
+| Nível                                         | Funcional(Sistema)                                                                 |
+| Técnica                                       | Caixa Preta                                                                        |
+| Ambiente                                      | Ambiente de Testes                                                                 |
+| Papéis Responsáveis                           | Testador                                                                           |
+| Pré-Condições                                 | O ator deve estar logado no sistema.                                               |
+|                                               | O ator deve estar na página inicial de um projeto com pelo menos uma tarefa cadastrada                                  |
+| Procedimento                                  | 1. Clicar em cima de qualquer tarefa, com o botão esquerdo do mouse                                                      |
+|                                               | 2. Adicionar ao campo descrição, a palavra 'teste' e clicar em “Salvar”                                                              |
+| Resultado Esperado                            | 1. O sistema abre os dados para edição                                      |
+|                                               | 2. O sistema deverá deverá mostrar a tarefa recém-editada na lista de tarefas do projeto com a label editada  |
+| Status                                        |                                                                                    |
+| Descrição do Defeito ou Falha                 |                                                                                    |
+| Ponto no Ciclo de Vida que deve ser executado | Testes e Integração                                                                |
+
 | ID                                            | 11                                                                                                                                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Descrição                                     | CT011 - Testar Conclusão da Tarefa                                                                                                                                                                    |
