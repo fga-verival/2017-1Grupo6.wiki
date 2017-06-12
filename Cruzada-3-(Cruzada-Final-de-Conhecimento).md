@@ -720,8 +720,7 @@ As ferramentas descritas no item anterior também deverão estar instaladas.
 |Descrição        |   TC023 Mover tarefa para um projeto não existente     |
 |Objetivo         |  Comprovar que a lista de projetos para mover tarefa não lista projeto não existente      |
 |Requisito        |  A10 Mover tarefa para outro projeto      |
-|Foco de Qualidade|  Funcionalidade
-Segurança (integridade) |
+|Foco de Qualidade|  Funcionalidade, Segurança (integridade) |
 |Nível            | Funcional(Sistema)       |
 |Técnica          | Caixa Preta       |
 | Ambiente        |   Ambiente de Testes     |
