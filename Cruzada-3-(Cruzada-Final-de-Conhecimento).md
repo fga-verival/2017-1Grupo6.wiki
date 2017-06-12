@@ -298,7 +298,12 @@ Otimize seu tempo ao criar cópias de suas tarefas.
 Para um maior controle sobre os testes, os computadores deverão possuir os seguintes recursos computacionais: 
 
 ## 3.5 Ambientes de testes a serem estabelecidos
-Para um maior controle sobre os testes, os computadores deverão possuir os seguintes recursos computacionais: 
+Para um maior controle sobre os testes,um **ambiente de testes** deverá ser criado com os seguintes recursos computacionais:
+
+....
+
+As ferramentas do item anterior também deverão estar instaladas.
+
 
 
 ## 3.5 Roteiro de testes 
